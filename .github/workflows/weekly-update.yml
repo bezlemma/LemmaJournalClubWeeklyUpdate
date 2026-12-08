@@ -2,8 +2,11 @@ name: Biophysics weekly update
 
 on:
   schedule:
-    # 09:00 Eastern during daylight saving time; 08:00 during standard time.
-    - cron: "0 13 * * 1"
+    # Start early Monday, away from the busy top of the hour. Retry missed runs.
+    - cron: '17 6,10,14,18 * * 1'
+      timezone: America/New_York
+    - cron: '17 8 * * 2'
+      timezone: America/New_York
   workflow_dispatch:
     inputs:
       regenerate_current:
@@ -22,26 +25,50 @@ on:
         default: false
         type: boolean
       skip_email:
-        description: "Publish the corrected website edition without sending email"
+        description: "Publish the website edition without sending subscriber or warning emails"
         required: false
         default: false
         type: boolean
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: biophysics-weekly-update
   cancel-in-progress: false
 
 jobs:
+  schedule-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      due: ${{ steps.check.outputs.due }}
+      as_of: ${{ steps.check.outputs.as_of }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check whether this week's publication already completed
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WEEKLY_WORKFLOW: weekly-update.yml
+          WEEKLY_JOB: build-edition
+        run: |
+          python3 .github/scripts/test_weekly_schedule.py
+          python3 .github/scripts/weekly_schedule.py
   build-edition:
+    needs: schedule-check
+    if: needs.schedule-check.outputs.due == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 75
 
     steps:
       - name: Check out the paper pipeline
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Install Julia
         uses: julia-actions/setup-julia@v2
@@ -392,11 +419,15 @@ jobs:
               echo "The newsletter was not sent. The frozen source archive may already be committed; the failure reason above identifies whether public website publication completed."
             } >> "$GITHUB_STEP_SUMMARY"
           else
-            echo "# ✅ SUCCEEDED — edition validated and delivery step completed" >> "$GITHUB_STEP_SUMMARY"
+            if [ "${{ inputs.skip_email }}" = "true" ]; then
+              echo "# ✅ SUCCEEDED — edition validated and published; email skipped" >> "$GITHUB_STEP_SUMMARY"
+            else
+              echo "# ✅ SUCCEEDED — edition validated and delivery step completed" >> "$GITHUB_STEP_SUMMARY"
+            fi
           fi
 
       - name: Email the owner if the weekly run failed
-        if: ${{ failure() || steps.delivery_monitor.outcome == 'failure' }}
+        if: ${{ inputs.skip_email != true && (failure() || steps.delivery_monitor.outcome == 'failure') }}
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           WARNING_EMAIL: ${{ secrets.WARNING_EMAIL }}
