@@ -2,8 +2,8 @@ name: Biophysics weekly update
 
 on:
   schedule:
-    # Start early Monday, away from the busy top of the hour. Retry missed runs.
-    - cron: '17 6,10,14,18 * * 1'
+    # Backup publication checks; the Cloudflare clock handles preparation and 8 a.m. email.
+    - cron: '17 0,3,6 * * 1'
       timezone: America/New_York
     - cron: '17 8 * * 2'
       timezone: America/New_York
@@ -306,7 +306,7 @@ jobs:
 
       - name: Email the edition to active subscribers
         id: newsletter
-        if: ${{ inputs.skip_email != true }}
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.skip_email != true }}
         env:
           NEWSLETTER_API_URL: ${{ secrets.NEWSLETTER_API_URL }}
           NEWSLETTER_ADMIN_TOKEN: ${{ secrets.NEWSLETTER_ADMIN_TOKEN }}
@@ -353,7 +353,7 @@ jobs:
 
       - name: Verify signed Resend delivery events arrived
         id: delivery_monitor
-        if: ${{ success() && inputs.skip_email != true && steps.newsletter.outputs.sent != '0' }}
+        if: ${{ success() && steps.newsletter.outcome == 'success' && steps.newsletter.outputs.sent != '0' }}
         continue-on-error: true
         env:
           NEWSLETTER_API_URL: ${{ secrets.NEWSLETTER_API_URL }}
