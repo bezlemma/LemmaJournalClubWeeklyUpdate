@@ -1754,17 +1754,6 @@
         ]
     },
     {
-        "doi": "10.1158/0008-5472.35187617",
-        "link": "https://doi.org/10.1158/0008-5472.35187617",
-        "abstract": "&lt;p&gt;Supplementary Table S5 shows the gating strategy for blood immune cells.&lt;/p&gt;",
-        "authors": "Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell",
-        "title": "Supplementary Table S5 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis",
-        "date": "2026-12-02T00:00:00+00:00",
-        "source": "CrossRef/Featured",
-        "images": [
-        ]
-    },
-    {
         "doi": "10.64898/2026.12.02.770905",
         "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770905v1",
         "abstract": "The scope of AlphaFold applications continues to expand as efforts increasingly focus on identifying the physical and biological information that can be reliably extracted from its predictions. A particularly challenging problem is the characterization of ensembles of protein complexes involving intrinsically disordered regions, and the conformational heterogeneity underlying their biological function. Here, we demonstrate that AlphaFold can generate actionable insights into protein-protein interactions and ensemble behavior through systematic analysis of its predicted aligned error (PAE) values which measures confidence in predicted amino acid pairwise aligned positions. By tracking PAE values across an in-silico titration of two multivalent interacting proteins, we find that high-confidence predictions are maintained for binders forming homogeneous complexes, whereas confidences scale with complex size differently for heterogeneous binders than for non-binders. These results indicate that signatures of conformational heterogeneity are encoded in AlphaFold's confidence metrics, even when they are not readily apparent from the predicted structures themselves. Our findings establish a framework for leveraging AlphaFold confidence estimates to formulate testable hypotheses about the heterogeneity of protein-protein interaction ensembles and highlight the broader application of AlphaFold-derived metrics for investigating dynamic and multivalent protein interactions.",
@@ -1831,28 +1820,6 @@
         ]
     },
     {
-        "doi": "10.1158/0008-5472.35187638",
-        "link": "https://doi.org/10.1158/0008-5472.35187638",
-        "abstract": "&lt;p&gt;Supplementary Figure S7 shows spatial-transcriptomics support for AC484-associated neutrophil remodeling.&lt;/p&gt;",
-        "authors": "Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell",
-        "title": "Supplementary Figure S7 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis",
-        "date": "2026-12-02T00:00:00+00:00",
-        "source": "CrossRef/Featured",
-        "images": [
-        ]
-    },
-    {
-        "doi": "10.1158/0008-5472.35187644",
-        "link": "https://doi.org/10.1158/0008-5472.35187644",
-        "abstract": "&lt;p&gt;Supplementary Figure S5 shows the signature scoring and RNA velocity confirm alveolar macrophage identity.&lt;/p&gt;",
-        "authors": "Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell",
-        "title": "Supplementary Figure S5 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis",
-        "date": "2026-12-02T00:00:00+00:00",
-        "source": "CrossRef/Featured",
-        "images": [
-        ]
-    },
-    {
         "doi": "10.64898/2026.12.02.770958",
         "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770958v1",
         "abstract": "Membrane asymmetry is emerging as a critical modulator of bilayer properties. Differences in the numbers of lipids between the two leaflets in particular can alter membrane structure in dramatic ways. Yet, the extent to which a bilayer can tolerate these effects while preserving its integrity remains unclear. Here, using a combination of molecular dynamics simulations, theory and experiments, we investigate the mechanisms by which lipid number asymmetry can produce instabilities in single-component bilayers. In coarse-grained simulations, we find that the deformation of the bilayer is determined largely by the packing density of the overpopulated leaflet, which becomes more compressed with increasing imbalance and buckles upon reaching a critical threshold. Applying net bilayer tension suppresses this deformation by shifting leaflet packing away from the critical threshold, restoring a flat bilayer morphology. Similarly, in all-atom simulations, net tension can effectively reduce the bilayer torque density, i.e. the propensity of the bilayer to curve, although the effect is limited. These observations naturally raise the question of whether externally applied net tension can enhance the tolerance of a membrane to lipid number imbalance. To test this hypothesis, we use cyclodextrin to extract lipids from the outer leaflet of extruded vesicles, generating liposomes with increasing number asymmetry. By applying net tension via fixed osmotic gradients, we find that positive and negative net tensions have opposite effects on the onset and breakpoint of vesicle solubilization. Using a theoretical model validated by the simulations, we relate the experimental trends to an asymmetry-induced net bilayer tension leading to stretching-dominated bilayer instability at the onset of solubilization and compression-dominated collapse at the breakpoint. Our results thus both demonstrate and mechanistically explain how positive and negative net tensions can increase the tolerance of lipid bilayers to lipid number imbalance.",
@@ -1860,28 +1827,6 @@
         "title": "Net tension increases bilayer tolerance for lipid number imbalance",
         "date": "2026-12-02T00:00:00+00:00",
         "source": "bioRxiv",
-        "images": [
-        ]
-    },
-    {
-        "doi": "10.1158/0008-5472.35187635",
-        "link": "https://doi.org/10.1158/0008-5472.35187635",
-        "abstract": "&lt;p&gt;Supplementary Figure S8 shows the the CellChat interaction-count summary (outgoing vs incoming signals per cell type).&lt;/p&gt;",
-        "authors": "Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell",
-        "title": "Supplementary Figure S8 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis",
-        "date": "2026-12-02T00:00:00+00:00",
-        "source": "CrossRef/Featured",
-        "images": [
-        ]
-    },
-    {
-        "doi": "10.1158/0008-5472.35187620",
-        "link": "https://doi.org/10.1158/0008-5472.35187620",
-        "abstract": "&lt;p&gt;Supplementary Table S4 shows the gating strategy for lung immune cells in the macrophage depletion studies.&lt;/p&gt;",
-        "authors": "Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell",
-        "title": "Supplementary Table S4 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis",
-        "date": "2026-12-02T00:00:00+00:00",
-        "source": "CrossRef/Featured",
         "images": [
         ]
     },
@@ -1952,17 +1897,6 @@
         ]
     },
     {
-        "doi": "10.1158/0008-5472.35187653",
-        "link": "https://doi.org/10.1158/0008-5472.35187653",
-        "abstract": "&lt;p&gt;Supplementary Figure S2 shows that AC484 blocks metastasis without shrinking the primary tumor.&lt;/p&gt;",
-        "authors": "Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell",
-        "title": "Supplementary Figure S2 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis",
-        "date": "2026-12-02T00:00:00+00:00",
-        "source": "CrossRef/Featured",
-        "images": [
-        ]
-    },
-    {
         "doi": "10.64898/2026.12.02.770791",
         "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770791v1",
         "abstract": "The direct repeats of CRISPR Cas systems participate in all three stages of the CRISPR Cas defense mechanism, from adaptation to interference, suggesting that they encode functional properties beyond their role as sequence signatures. Here, we link the spatial arrangement of nucleotides in hypothetical 8 bp sequences to their strand-separation and hybridization dynamics by incorporating the sequence dependent asymmetric cooperativity model to understand the functional significance of sequence architecture. Sequences with similar nucleotide content show distinct kinetic behavior; in particular, sequences with identical GC content differ in strand dynamics depending on how G and C bases are distributed. We characterize these arrangements using cumulative skew profiles: the RY skew captures the distribution of purines and pyrimidines, and the GC skew and AT skew capture the distribution of G relative to C and of A relative to T, respectively. The skew profiles of the direct repeats resemble those of hypothetical RY sequences with shorter strand-separation and hybridization times. The skew profiles reveal distinct pairwise similarities among CRISPR Cas types, with Type I resembling Type IV, Type II resembling Type V, and Type III resembling Type VI, which may reflect underlying functional and evolutionary relationships. Building on these biophysical insights, we show that skew profiles enable robust classification of CRISPR Cas subtypes with a deep-learning framework, achieving an overall accuracy of 87.15%, a Matthews correlation coefficient (MCC) of 0.85, and a mean AUC of 0.98. The observed similarities in the skew profiles across this classification provide insight into the underlying evolutionary relationships among different subtypes. These results identify skew profiles of direct repeats as an underappreciated source of biophysical information and offer a mechanistically informed route to CRISPR Cas classification that does not rely on Cas gene signatures alone.",
@@ -1985,28 +1919,6 @@
         ]
     },
     {
-        "doi": "10.1158/0008-5472.35187671",
-        "link": "https://doi.org/10.1158/0008-5472.35187671",
-        "abstract": "&lt;p&gt;Supplementary Figure S10 shows that AC484 raises IFNγ in BAL (not serum) at a later timepoint (Day29 post tumor inoculation).&lt;/p&gt;",
-        "authors": "Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell",
-        "title": "Supplementary Figure S10 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis",
-        "date": "2026-12-02T00:00:00+00:00",
-        "source": "CrossRef/Featured",
-        "images": [
-        ]
-    },
-    {
-        "doi": "10.1158/0008-5472.35187665",
-        "link": "https://doi.org/10.1158/0008-5472.35187665",
-        "abstract": "&lt;p&gt;Supplementary Figure S12 shows that anti-CSF1R depletion of interstitial macrophages (sparing AMs) does not impair AC484's anti-metastatic efficacy.&lt;/p&gt;",
-        "authors": "Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell",
-        "title": "Supplementary Figure S12 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis",
-        "date": "2026-12-02T00:00:00+00:00",
-        "source": "CrossRef/Featured",
-        "images": [
-        ]
-    },
-    {
         "doi": "10.1128/msystems.01292-26",
         "link": "https://doi.org/10.1128/msystems.01292-26",
         "abstract": "ABSTRACT\n                  \n                    \n                    Plasmids store auxiliary genes that address environmental challenges such as antibiotics. In the short term, plasmid loss can be advantageous to hosts if plasmid benefits are temporary, but costs are permanent. However, this loss can proceed to plasmid extinction, with access to plasmid-derived benefits permanently lost. We consider a worst-case scenario: a plasmid that yields benefits only infrequently, imposes high costs that cannot be alleviated, and whose host population faces a competitor that cannot acquire the costly plasmid. Thus, horizontal transmission of this plasmid is detrimental to the host population when the plasmid does not provide benefits. Using population models, we demonstrate that—counterintuitively—plasmid-dependent phages can enable high-cost plasmid survival. Phage predation pins the plasmid at low abundance, effectively neutralizing the plasmid cost at the population level, and boosting persistence time. When the costly plasmid becomes beneficial, it spreads and survives by vertical transmission until benefits subside.",
@@ -2025,17 +1937,6 @@
         "title": "Chain Length Dependence of poly-Lysine -- poly-Uridine Condensate Structure and Properties",
         "date": "2026-12-02T00:00:00+00:00",
         "source": "bioRxiv",
-        "images": [
-        ]
-    },
-    {
-        "doi": "10.1158/0008-5472.35187650",
-        "link": "https://doi.org/10.1158/0008-5472.35187650",
-        "abstract": "&lt;p&gt;Supplementary Figure S3 shows that depleting CD8&lt;sup&gt;+&lt;/sup&gt; T or NK cells doesn't affect primary tumor growth.&lt;/p&gt;",
-        "authors": "Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell",
-        "title": "Supplementary Figure S3 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis",
-        "date": "2026-12-02T00:00:00+00:00",
-        "source": "CrossRef/Featured",
         "images": [
         ]
     },

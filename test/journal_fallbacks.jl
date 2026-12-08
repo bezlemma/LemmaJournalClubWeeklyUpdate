@@ -7,6 +7,7 @@ isdefined(@__MODULE__, :Paper) || include(joinpath(@__DIR__, "..", "fetch_papers
 @testset "Featured Crossref transient recovery and failure bounds" begin
     day = WINDOW_END_DATE - Day(1)
     record = Dict(
+        "type" => "journal-article",
         "title" => ["Membrane mechanics after transient recovery"],
         "DOI" => "10.1234/recovered",
         "author" => [Dict("given" => "Test", "family" => "Researcher")],
@@ -469,7 +470,7 @@ end
     doi = "10.1038/s41567-026-03505-y"
     primary = "https://www.nature.com/articles/s41567-026-03505-y"
     day = WINDOW_END_DATE
-    record = (; title=["Active-flow-driven DNA remodelling generates millimetre-scale mechanical oscillations"],
+    record = (; type="journal-article", title=["Active-flow-driven DNA remodelling generates millimetre-scale mechanical oscillations"],
               DOI=doi, author=[(; given="Alexandra M.", family="Tayar")], resource=(; primary=(; URL=primary)),
               published=Dict("date-parts" => [[year(day), month(day), Dates.day(day)]]))
     transport(url; kwargs...) = HTTP.Response(200, JSON3.write((; message=(; items=[record]))))
@@ -489,4 +490,43 @@ end
     rss = Paper(; source="Nature", doi, title=wrong.title, abstract_text)
     merged = only(deduplicate_papers([rss, wrong]))
     @test merged.source == "CrossRef/Featured" && merged.abstract == abstract_text
+end
+
+
+@testset "featured search rejects component deposits before abstract recovery" begin
+    day = WINDOW_END_DATE - Day(1)
+    article = Dict("type" => "journal-article", "title" => ["Membrane mechanics"],
+        "DOI" => "10.1234/article", "author" => [Dict("given" => "A", "family" => "Researcher")],
+        "abstract" => repeat("Measurements of membrane forces and mechanical responses. ", 3),
+        "published" => Dict("date-parts" => [[year(day), month(day), Dates.day(day)]]))
+    supplement = merge(article, Dict("type" => "posted-content", "subtype" => "other",
+        "DOI" => "10.1158/0008-5472.35187638", "abstract" => "",
+        "title" => ["Supplementary Figure S7 from PTPN1/2 Inhibition"],
+        "relation" => Dict("is-supplement-to" => [Dict("id" => "10.1158/0008-5472.CAN-26-0770")])) )
+    unnamed = merge(supplement, Dict("title" => ["Spatial transcriptomics measurements"]))
+    dataset = merge(article, Dict("type" => "dataset"))
+    component = merge(article, Dict("type" => "component"))
+    preprint = merge(article, Dict("type" => "posted-content", "subtype" => "preprint", "DOI" => "10.1101/preprint"))
+    # Components must not crowd a legitimate article out of a ten-result query.
+    records = [fill(supplement, 12); unnamed; dataset; component; article; preprint]
+    transport = function(url; kwargs...)
+        @test occursin("rows=1000", url)
+        @test occursin("until-pub-date", url)
+        HTTP.Response(200, JSON3.write(Dict("message" => Dict("items" => records, "total-results" => length(records)))))
+    end
+    found = _query_crossref_orcid("0000-test", "Test Author", string(day); http_get=transport,
+        scrape=(args...; kwargs...) -> error("A supplement must never trigger article scraping"))
+    @test Set(p.doi for p in found) == Set(["10.1234/article", "10.1101/preprint"])
+    for item in [supplement, unnamed, dataset, component]
+        raw = JSON3.read(JSON3.write(item))
+        @test crossref_item_to_paper(raw, "Example Journal", :include_all) === nothing
+    end
+    @test !crossref_research_record(JSON3.read(JSON3.write(merge(article, Dict("type" => "unknown")))))
+    @test crossref_research_record(JSON3.read(JSON3.write(merge(article,
+        Dict("relation" => Dict("is-supplemented-by" => [Dict("id" => "10.1234/data")]))))))
+    partial = (url; kwargs...) -> HTTP.Response(200, JSON3.write(Dict("message" => Dict("items" => [article], "total-results" => 1001))))
+    @test_throws ErrorException _query_crossref_orcid("0000-test", "Test Author", string(day); http_get=partial)
+    cached = [Paper(; source="CrossRef/Featured", title=first(supplement["title"]), doi=supplement["DOI"]),
+              Paper(; source="Nature", title="Membrane mechanics", doi="10.1234/article")]
+    @test length(deduplicate_papers(cached)) == 1
 end

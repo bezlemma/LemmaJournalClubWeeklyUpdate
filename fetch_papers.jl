@@ -3,6 +3,8 @@ using Gumbo, Cascadia
 using Dates, TimeZones
 isdefined(@__MODULE__, :GreenAuthors) || include(joinpath(@__DIR__, "green_authors.jl"))
 using .GreenAuthors
+isdefined(@__MODULE__, :PaperKind) || include(joinpath(@__DIR__, "paper_kind.jl"))
+using .PaperKind
 
 # ─── Configuration ───────────────────────────────────────────────────────────
 
@@ -298,7 +300,8 @@ const NON_RESEARCH_TYPES = [
 ]
 
 function is_research_article(title::AbstractString, summary::AbstractString="";
-                             article_type::AbstractString="")::Bool
+                             article_type::AbstractString="", subtype::AbstractString="")::Bool
+    isempty(nonpaper_reason(title; article_type, subtype)) || return false
     tl = lowercase(title)
     any(t -> occursin(t, tl), EXCLUDE_TERMS) && return false
     any(pat -> occursin(pat, tl), SOFTWARE_PIPELINE_TITLE_PATTERNS) && return false
@@ -1146,7 +1149,7 @@ function europepmc_item_to_paper(item, source_name::AbstractString, group_type::
     title = clean_europepmc_text(get(item, :title, ""))
     abstract_text = clean_europepmc_text(get(item, :abstractText, ""))
     article_type = europepmc_publication_types(item)
-    !is_research_article(title, abstract_text; article_type=article_type) && return nothing
+    !is_research_article(title, abstract_text; article_type=article_type, subtype=string(get(item, :subtype, ""))) && return nothing
 
     authors = europepmc_authors(item)
     doi = lowercase(strip(string(get(item, :doi, ""))))
@@ -1955,8 +1958,8 @@ function _query_crossref_orcid(orcid::String, author_name::String, from_date::St
     max_retries = 4
     url = "https://api.crossref.org/works"
     params = Dict(
-        "filter" => "orcid:$orcid,from-pub-date:$from_date",
-        "rows" => "10",
+        "filter" => "orcid:$orcid,from-pub-date:$from_date,until-pub-date:$WINDOW_END_DATE",
+        "rows" => "1000",
         "sort" => "published",
         "order" => "desc",
         "mailto" => CROSSREF_MAILTO,
@@ -1971,11 +1974,16 @@ function _query_crossref_orcid(orcid::String, author_name::String, from_date::St
                             status_exception=false, retry=false)
             if resp.status == 200
                 data = JSON3.read(String(resp.body))
-                items = get(get(data, :message, Dict()), :items, [])
+                message = get(data, :message, Dict())
+                items = get(message, :items, [])
+                total = get(message, Symbol("total-results"), length(items))
+                total > length(items) && error("Incomplete Crossref author response for $author_name: $(length(items)) of $total records")
                 for item in items
+                    crossref_research_record(item) || continue
                     title_parts = get(item, :title, ["No Title"])
                     title = isempty(title_parts) ? "No Title" : string(first(title_parts))
                     title = strip(html_to_text(replace(title, "\n" => " ")))
+                    is_research_article(title) || continue
 
                     # Authors
                     authors_raw = get(item, :author, [])
@@ -2094,6 +2102,7 @@ end
 
 function crossref_item_to_paper(item, source_name::AbstractString, group_type::Symbol;
                                 section_filter::Union{AbstractString,Nothing}=nothing)
+    crossref_research_record(item) || return nothing
     pub_date = crossref_effective_date(item)
     pub_date === nothing && error("Crossref record for $source_name has no usable publication date")
     publication_is_in_window(pub_date) || return nothing
@@ -2102,7 +2111,7 @@ function crossref_item_to_paper(item, source_name::AbstractString, group_type::S
     title = isempty(title_parts) ? "" : clean_europepmc_text(first(title_parts))
     abstract_text = clean_europepmc_text(get(item, :abstract, ""))
     article_type = string(get(item, :type, ""))
-    !is_research_article(title, abstract_text; article_type=article_type) && return nothing
+    !is_research_article(title, abstract_text; article_type=article_type, subtype=string(get(item, :subtype, ""))) && return nothing
 
     authors_list = String[]
     for author in get(item, :author, [])
@@ -2425,6 +2434,7 @@ function deduplicate_papers(papers::Vector{Paper})::Vector{Paper}
     unique_by_doi = Dict{String, Paper}()
     no_doi_papers = Paper[]
     for paper in papers
+        isempty(nonpaper_reason(paper.title; doi=something(paper.doi, ""), link=paper.link)) || continue
         doi = paper.doi === nothing ? nothing : normalize_doi(paper.doi)
         doi === nothing && (doi = normalize_doi(paper.link))
         if doi === nothing

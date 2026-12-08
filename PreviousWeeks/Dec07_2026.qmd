@@ -48,69 +48,15 @@ Spatially targeted electrical pulse sequences designed using physics-informed op
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-#### [Supplementary Table S5 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis](<https://doi.org/10.1158/0008-5472.35187617>)
-*Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell* <br>
-Gating strategies for identifying and analyzing blood immune cell populations are detailed.
-:::
-
-::: {.g-col-12 .g-col-md-6}
 #### [Intrinsic fluctuations constrain mechanical information in active cytoskeletal networks](<https://doi.org/10.1073/pnas.2609991123>)
 *Xilai Xiao, Sheng Chen, Vikrant Yadav, Ian Linsmeier, Michael P. Murrell* <br>
 Light-driven actomyosin networks operate at a mechanical resolution bound determined by the ratio of susceptibility to noise rather than active force magnitude alone, enabling distinct mechanical states to be multiplexed through force propagation and collective filament bundling.
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-#### [Supplementary Figure S7 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis](<https://doi.org/10.1158/0008-5472.35187638>)
-*Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell* <br>
-Spatial-transcriptomics data provide evidence for AC484-associated neutrophil remodeling.
-:::
-
-::: {.g-col-12 .g-col-md-6}
-#### [Supplementary Figure S5 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis](<https://doi.org/10.1158/0008-5472.35187644>)
-*Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell* <br>
-Signature scoring and RNA velocity analyses confirm the specific identity of alveolar macrophages.
-:::
-
-::: {.g-col-12 .g-col-md-6}
-#### [Supplementary Figure S8 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis](<https://doi.org/10.1158/0008-5472.35187635>)
-*Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell* <br>
-CellChat interaction analysis details the balance of outgoing and incoming signals across distinct cell types.
-:::
-
-::: {.g-col-12 .g-col-md-6}
-#### [Supplementary Table S4 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis](<https://doi.org/10.1158/0008-5472.35187620>)
-*Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell* <br>
-Gating strategies for identifying lung immune cells during macrophage depletion experiments are detailed.
-:::
-
-::: {.g-col-12 .g-col-md-6}
-#### [Supplementary Figure S2 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis](<https://doi.org/10.1158/0008-5472.35187653>)
-*Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell* <br>
-AC484 blocks metastasis without shrinking the primary tumor.
-:::
-
-::: {.g-col-12 .g-col-md-6}
-#### [Supplementary Figure S10 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis](<https://doi.org/10.1158/0008-5472.35187671>)
-*Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell* <br>
-AC484 selectively elevates IFNγ levels in bronchoalveolar lavage fluid rather than serum at 29 days post-tumor inoculation.
-:::
-
-::: {.g-col-12 .g-col-md-6}
-#### [Supplementary Figure S12 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis](<https://doi.org/10.1158/0008-5472.35187665>)
-*Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell* <br>
-Selective depletion of interstitial macrophages via anti-CSF1R treatment, while sparing alveolar macrophages, does not impair the anti-metastatic efficacy of AC484.
-:::
-
-::: {.g-col-12 .g-col-md-6}
 #### [Do plasmid-dependent phages promote the survival of costly plasmids?](<https://doi.org/10.1128/msystems.01292-26>)
 *Jonathon L. Yuly, Matthew Avallone, Lawrence Abad, Ned S. Wingreen* <br>
 Predation by plasmid-dependent phages maintains plasmid-bearing host populations at low densities, neutralizing overall costs and extending plasmid persistence until environmental conditions render the plasmid beneficial.
-:::
-
-::: {.g-col-12 .g-col-md-6}
-#### [Supplementary Figure S3 from PTPN1/2 Inhibition Remodels the Pulmonary Myeloid Landscape to Induce Alveolar Macrophage–Mediated Control of Lung Metastasis](<https://doi.org/10.1158/0008-5472.35187650>)
-*Yue Liu, Im-Meng Sun, Marc Creixell, Jordan Brown, Samir Kharbanda, James J. Lee, Varahram Shahryari, Kayley Hake, Jacqueline O’Hara, Kenneth J. Finn, Nianxin Yang, Lolita Penland, Jiaxi Wang, Ka Man Li, John Balibalos, Aaron W. Stebbins, Patrick M. Godfrey, Po-Han Tai, Evangelia Malahias, Wenjun Kong, Nicole Fong, David Hendrickson, Shagun Gupta, Leanne J.G. Chan, Fiona E. McAllister, Chirag H. Patel, Marcia N. Paddock, Tuan Andrew Nguyen, Fiona A. Harding, Jonathan D. Powell* <br>
-Depletion of CD8+ T or NK cells does not affect primary tumor growth.
 :::
 
 :::

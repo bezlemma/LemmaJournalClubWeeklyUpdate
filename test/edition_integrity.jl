@@ -123,3 +123,34 @@ valid_item(index::Int; kwargs...) = (
     @test length(kept) == 1
     @test length(removed) == 1
 end
+
+
+@testset "supplementary items cannot pass the publication or email gate" begin
+    day = Date(2026, 8, 10)
+    titles = ["Supplementary Figure S7 from PTPN1/2 Inhibition",
+              "Supplementary Table S5 from PTPN1/2 Inhibition",
+              "Supporting Information", "Supplemental Movie 2",
+              "Figure 1 from Membrane mechanics", "S1 Fig. Membrane mechanics",
+              "Source data for Membrane mechanics", "<b>Supplementary</b> Figure S2",
+              "Membrane mechanics - Supporting Information"]
+    for title in titles
+        p = valid_paper(1); p[:title] = title
+        items = [valid_item(i) for i in 1:50]
+        items[1] = (paper=p, summary=items[1].summary)
+        @test !isempty(selected_edition_issues(items, day))
+        kept, removed = sanitize_candidates([p, valid_paper(2)], day)
+        @test length(kept) == 1 && length(removed) == 1
+    end
+    p = valid_paper(1); p[:link] = "https://doi.org/10.1371/journal.pone.1234567.s001"
+    @test any(contains("component"), candidate_issues(p, day))
+    p = valid_paper(1); p[:type] = "dataset"
+    @test !isempty(candidate_issues(p, day))
+    p = Dict{Symbol, Any}(valid_paper(1)); p[:relation] = Dict("is-supplement-to" => [Dict("id" => "10.1234/parent")])
+    @test !isempty(candidate_issues(p, day))
+    for title in ["Improved Parameterization of Ion Channel Kinetic Models with Dataset Supplementation",
+                  "Figure-ground segregation in active systems", "Supplementary motor area dynamics",
+                  "Stable patterns in a fluid", "Table-top imaging of cell mechanics"]
+        p = valid_paper(1); p[:title] = title
+        @test isempty(candidate_issues(p, day))
+    end
+end

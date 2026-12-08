@@ -1,6 +1,8 @@
 module EditionIntegrity
 
 using Dates
+include(joinpath(@__DIR__, "paper_kind.jl"))
+using .PaperKind
 
 export MIN_EDITION_PAPERS,
        canonical_doi,
@@ -99,6 +101,10 @@ end
 function candidate_issues(record, edition_date::Date)::Vector{String}
     issues = String[]
     title = field_text(record, :title)
+    kind_issue = nonpaper_reason(title; doi=field_text(record, :doi), link=field_text(record, :link),
+        article_type=field_text(record, :type), subtype=field_text(record, :subtype),
+        relation=get(record, :relation, nothing))
+    isempty(kind_issue) || push!(issues, kind_issue)
 
     for field in (:title, :authors, :abstract, :link, :source, :date)
         value = field_text(record, field)
