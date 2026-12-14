@@ -1,0 +1,659 @@
+---
+title: "Dec 7 26"
+edition_id: "2026-12-07"
+window_end_date: "2026-12-14"
+format:
+  html:
+    toc: false
+---
+
+# Featured Papers
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+#### [Cell Size Heterogeneity Controls Crystallization of the Developing Fruit Fly Wing](<http://link.aps.org/doi/10.1103/fftq-nnxf>)
+*Kartik Chhajed, Franz S. Gruber, Raphaël Etournay, Natalie A. Dye, Frank Jülicher, and Marko Popović* <br>
+Variations in cell size dictate the structural transition between ordered and disordered cellular packings.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+#### [Nuclear geometry predicts local nuclear pore dilation through envelope tension](<https://doi.org/10.64898/2026.12.09.772547>)
+*Gotthold Fläschner, Marc Molina-Jordán, Anabel-Lise Le Roux, Timon André, Aina Albajar, Cristina de la Parte, Maddi Garcia-Ayerbe, Roi Eliasian, Miguel González-Martín, Ignasi Granero-Moya, Wanlu Zhang, Joaquim Torra, Xavier Trepat, Jan Ellenberg, María García-Parajó, Barak Raveh, Jonas Ries, Ion Andreu, Pere Roca-Cusachs* <br>
+Interplay between internal nuclear pressure and external cellular forces governs the distribution of nuclear envelope tension, altering nuclear pore transport channel dimensions to modulate nucleocytoplasmic exchange.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+#### [Basement membrane dynamics govern salivary gland budding morphogenesis](<https://doi.org/10.64898/2026.12.09.772439>)
+*Justin Tauber, E. Angelo Morales, Hangyu Li, Jijun Cui, Carsen Stringer, Gary P. T. Choi, Shaohe Wang, L. Mahadevan* <br>
+A mechanical instability caused by epithelial growth outpacing basement membrane relaxation drives organ branching, with membrane thickness dynamically regulating the suppression and acceleration of bud formation.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+#### [Genome-scale cell surface crowding measurements identify regulators of plasma membrane accessibility](<https://doi.org/10.64898/2026.12.08.772425>)
+*Daniel S.W. Lee, Esther (Jeong Yoon) Kim, Ellen Robey, Daniel A Fletcher* <br>
+Intracellular actin-cortex attachment, overall biosynthetic flux, and cell surface RNAs dynamically modulate the cell surface crowding barrier to regulate receptor accessibility and cell responsiveness.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+#### [Cross-tissue FGF signaling coordinates the primary-to-secondary neural tube transition](<https://doi.org/10.64898/2026.12.08.772151>)
+*Jian Xiong Wang, Marius Predel, Siew Zhuan Tan, Anneka Platts, Margaritis Voliotis, Melanie White* <br>
+Convergent thickening of the junctional zone drives neural tube continuity by leveraging dual FGF pathways to promote local cell ingression while suppressing fibronectin deposition in the adjacent non-neural ectoderm.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+#### [Actin-driven cytoplasmic flows and microtubule transport organize metabolically distinct mitochondria during mouse oocyte maturation](<https://doi.org/10.64898/2026.12.07.772124>)
+*Yash Rana, Daniel Needleman* <br>
+Differential cytoskeletal sorting based on intrinsic mitochondrial protein heterogeneity concentrates high-membrane potential organelles near the meiotic spindle and preferentially partitions them into the second polar body, serving as a potential quality control mechanism for the inheriting embryo.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+#### [Multiscale wrinkling and folding dynamics in epithelial shells](<https://doi.org/10.1038/s41586-026-11377-8>)
+*Nimesh Chahare, Adam Ouzeri, Thomas Wilson, Pradeep K. Bal, Tom Golde, Guillermo Vilanova, Özge Özgüç, Pau Pujol-Vives, Pere Roca-Cusachs, Xavier Trepat, Marino Arroyo* <br>
+Cytoskeletal contractility, tissue geometry, and viscous confinement dictate how compressive stress is buffered across spatial scales, controlling the emergence of short-lived subcellular actin wrinkles versus long-lived supracellular folds that alter downstream mechanosignalling.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+#### [Controlling fiber network structure and dynamics with active fluid](<http://arxiv.org/abs/2612.13482v1>)
+*Sattvic Ray, Nathan Tavakolian, Reef Sweeney, Zvonimir Dogic* <br>
+Tuning crosslinker and motor concentrations allows active extensile stresses to shape passive actin networks into architectures ranging from fine meshworks undergoing system-wide oscillations to dynamically reconfigured, heterogeneous structures.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+#### [Elastocapillary Dynamics of Twistable Filaments in Multicomponent Fluids](<http://arxiv.org/abs/2612.12752v1>)
+*Sihan Liu, Andrej Košmrlj, Hongbo Zhao* <br>
+Torsional stress promotes structural compaction of elastic rods by thermodynamically coupling bending, stretching, and twisting forces to the surrounding fluid's phase dynamics.
+:::
+
+:::
+
+## More Papers
+
+#### [Multiscale sensing and synchronization with excitable mechanochemical waves](<https://www.biorxiv.org/content/10.64898/2026.12.08.772247v1>)
+*Losert, W.; Fourkas, J. T.; Herr, C.; Aronson, I.* <br>
+A multicellular phase-field model integrating excitable actin network dynamics demonstrates that local physical interactions alone are sufficient to drive long-range, tissue-scale sensing of environmental geometry.
+
+#### [Temporal Inference of Single-Molecule Emission Enables High-Fidelity Dynamic Super-Resolution Imaging in Living Cells](<https://www.biorxiv.org/content/10.64898/2026.12.07.771606v1>)
+*Zheng, Y.; Li, H.; Fang, L.; Gao, H.-C.; Bi, C.; Feng, Y.; Kim, D. H.; Zheng, C.; Deng, Q.; Huang, F.* <br>
+Translating photophysical temporal emission patterns into spatial constraints resolves high-density overlapping fluorescent emitters, achieving 15-nanometer spatial and 2-second temporal resolution to capture the rapid nanoscale dynamics of endoplasmic reticulum tubules and mitochondrial translocase clusters.
+
+#### [Collective ordering regulates escape in confined active systems](<http://arxiv.org/abs/2612.13672v1>)
+*Ludivine Sanchez Arias, Horacio Serna, Marco Polin, Idan Tuval* <br>
+Evaporation of a dense, self-organized microswimmer condensate continuously supplies free cells to a narrow aperture, driving a transition from initial non-exponential escape kinetics to simple exponential decay once the condensate is fully depleted.
+
+#### [Dimensionality of Molecular Crowding Regulates Protein Recruitment and Signaling at Membrane Interfaces](<https://www.biorxiv.org/content/10.64898/2026.12.07.771948v1>)
+*Bai, R.-H.; Wong, W.-T.; Huang, P.-T.; Liu, W.-X.; Yu, M.-C.; Lin, P.-T.; Wu, Y.-N.; Horng, J.-C.; Lin, C.-W.* <br>
+Two-dimensional surface crowding suppresses protein recruitment through steric shielding while accelerating in-plane catalysis, whereas crowding-driven surface phase condensation reverses recruitment inhibition at the cost of causing kinetic arrest in enzymatic reactions.
+
+#### [Phase Separation of Two Highly Charged Disordered Proteins Resolved at the Residue Level](<https://www.biorxiv.org/content/10.64898/2026.12.07.771924v1>)
+*Buus, F. S.; Ivanovic, M. T.; Prestel, A.; Galvanetto, N.; Sturup, S.; Best, R.; Schuler, B.; Kragelund, B. B.* <br>
+Dense-phase proteins engage in more extensive intermolecular interactions that slow backbone dynamics, while differential counterion partitioning between coexisting phases alters the local ionic environment to regulate phase behavior.
+
+#### [Coarse-grained molecular dynamics simulations of galectin-3 NTD condensate formation and properties](<https://www.nature.com/articles/s41598-026-83786-8>)
+*Rogowski, Paweł, Różycki, Bartosz* <br>
+Aromatic tyrosine and tryptophan residues drive the condensation process by forming strong intermolecular interactions that expand polypeptide conformations, slow dynamic movement, and reduce protein-solvent contacts within the dense phase.
+
+#### [Field-driven structure formation in colloidal polymers of magnetic nanoparticles](<http://arxiv.org/abs/2612.14998v1>)
+*Deniz Mostarac, Sofia S. Kantorovich, Philip J. Camp* <br>
+Irreversible clustering into globular or prolate shapes is dictated by the balance between dipole-dipole and solvent-mediated interactions, whereas finite magnetic anisotropy specifically governs the internal persistence length and orientation of the constituent chains rather than the overall cluster morphology.
+
+#### [Polymer-tail-regulated self-assembly and collective dynamics of active colloids](<http://arxiv.org/abs/2612.18758v1>)
+*Minakshi Jangir, Shibananda Das* <br>
+Dynamic conformational changes in passive polymer tails regulate active colloidal behavior by promoting cluster aggregation under weak propulsion and inducing tail-shielded fragmentation under strong driving to form rapidly coarsening, dynamically ordered assemblies.
+
+#### [Dynamical Reciprocity Links Mechanical and Motility Responses in Ideal Active Baths](<http://arxiv.org/abs/2612.16937v1>)
+*Chul-Ung Woo, Heiko Rieger* <br>
+Stationary displacement dynamics in ideal active baths quantitatively connect mechanical power transfer to motility-induced transport, enabling the self-intermediate scattering function to fully dictate all density-propulsion responses and fluctuation spectra without requiring detailed balance.
+
+#### [oxDNA3: Introducing sequence-dependent curvature and elasticity into a coarse-grained DNA model](<https://www.biorxiv.org/content/10.64898/2026.12.10.772990v1>)
+*Bonato, A.; Ouldridge, T. E.; Louis, A.; Doye, J. P. K.; Rovigatti, L.; Matthies, M.; Henrich, O.* <br>
+oxDNA3 incorporates physically motivated sequence-dependent interactions guided by atomistic predictions and experimental data to accurately model local geometry, intrinsic curvature, and elastic heterogeneity across length scales while preserving the original framework's computational efficiency and thermodynamic accuracy.
+
+#### [IDPAnneal - a physics-guided generative AI framework for temperature-dependent conformational ensembles of intrinsically disordered proteins](<https://www.biorxiv.org/content/10.64898/2026.12.09.772677v1>)
+*Rizuan, A.; Lee, S.; Aranganathan, A.; Joshi, P.; Tiwary, P.* <br>
+IDPAnneal leverages short multi-temperature molecular dynamics trajectories to learn Boltzmann population shifts, enabling the accurate generation of state-resolved atomistic structures at un-sampled temperatures while reducing post-sampling computational costs by over 500-fold.
+
+#### [Electric-Field Modulated Ion Adsorption Governs Protein Crystallisation and Phase Separation](<http://arxiv.org/abs/2612.14700v1>)
+*Agaya Johnson, Debes Ray, Lisa Keminer, Mahnoush Madani, Jan K. G. Dhont, Florian Platten, Sofia S. Kantorovich* <br>
+Anisotropic ion adsorption along the direction of an applied electric field induces a non-monotonic modulation of a protein's dipole moment, causing its crystallization boundary to shift non-linearly as field strength increases.
+
+#### [Beyond Additivity: Mean-Field Kinetic Theory of Multi-body Interactions in Active Matter](<http://arxiv.org/abs/2612.13029v1>)
+*Arabinda Bera, Horst-Holger Boltz, Thomas Ihle* <br>
+Degree-normalized alignment interactions among self-propelled particles generate a density-dependent effective coupling that shrinks the long-wavelength instability window at higher densities, preventing non-additive systems from being mapped onto standard additive models.
+
+#### [Cell-to-Cell Mechanical Heterogeneity Reproduces Age-Dependent Changes in Retinal Epithelial Architecture](<https://www.biorxiv.org/content/10.64898/2026.12.10.772968v1>)
+*Ray, S.; Bean, J.; Ebrahim, S.; Das, D.; Mohapatra, L.* <br>
+Increased cell-to-cell variance in junctional contractility, rather than alterations in average mechanical properties, drives the loss of structural regularity and increased geometric disorder in the aging tissue.
+
+#### [Emergent Ising criticality in chirality-reversing active spinner lattices](<http://arxiv.org/abs/2612.16241v1>)
+*Longfei Li, Xin Wu, Peng Liu, Mingcheng Yang* <br>
+Continuous ferromagnetic and antiferromagnetic phase transitions belonging to the two-dimensional Ising universality class emerge alongside a torque-driven first-order transition through the combined effects of thermal fluctuations, tangential coupling, and driving fields.
+
+#### [Does membrane tension help or hinder neck scission?](<https://www.biorxiv.org/content/10.64898/2026.12.08.772375v1>)
+*Prada, A.; Frey, F.; Saric, A.* <br>
+The opposing effects of membrane tension on neck scission arise from a balance of surface area changes, where tension shrinks spontaneously constricting necks to promote scission but detaches actively constricting protein filaments to prevent scission.
+
+#### [Demixing and Stepwise Crystallization in a Binary Colloidal System Driven by Critical Casimir Force](<http://arxiv.org/abs/2612.11106v1>)
+*Li Tian, Ji Cai, Clemens Bechinger, Bo Li* <br>
+Asymmetric surface chemistry drives species-selective critical Casimir forces that trigger binary colloidal demixing and stepwise crystallization through dense-liquid intermediates, forming distinct microstructures—from isolated crystallites to kinetically arrested alloys—depending on quench dynamics and particle concentration.
+
+#### [Emergent trade-offs between expansion and separation phases for orientational order of proliferating disks](<http://arxiv.org/abs/2612.18932v1>)
+*Tobias Büchner, Lukas Hupe, Jonas Isensee, Philip Bittihn* <br>
+Optimal nematic order in confined populations of dividing, transiently elongated cells occurs when isotropic growth occupies approximately 40% of the cell cycle, balancing shear-induced alignment against expansion-driven flow perturbations.
+
+#### [Interfacial Confinement Drives Robust Film Formation by Pseudomonas aeruginosa.](<https://www.biorxiv.org/content/10.64898/2026.12.07.771864v1>)
+*Gedde, H. K.; Tan, L.; Byeon, C.-H.; Azadi, P.; Akbey, U.; Niepa, T. H. R.* <br>
+High-stress fluid boundaries induce a switch from canonical alginate to glucose-rich Pel/Psl-like matrix production in *Pseudomonas aeruginosa*, assembling mechanically resilient viscoelastic films capable of resisting standard therapeutics.
+
+#### [Anti-synchronization in self-assembling Brownian oscillators](<http://arxiv.org/abs/2612.13522v1>)
+*Tim E. Veenstra, René van Roij, Marjolein Dijkstra* <br>
+Dynamic network reorganization enabled by particle mobility stabilizes collective anti-phase order across a rich spectrum of thermodynamic phases, ranging from anti-synchronized crystals to gels.
+
+#### [A cluster-level rheological mechanism for flow-accelerated α-synuclein fibrillation](<https://www.pnas.org/doi/abs/10.1073/pnas.2617222123?af=R>)
+*Yuria Mukai, Junya Fukuno, Tomomi Takahashi, Takashi Nonaka, Rei Kurita* <br>
+Preexisting mesoscopic precursor clusters concentrate locally under weak mechanical stress via stress–diffusion coupling, lowering the energy barrier for fibril conversion without requiring the deformation of individual protein monomers.
+
+#### [A single-molecule reporter of membrane-proximal actin detects rapid remodeling upon B cell receptor clustering](<https://www.cell.com/biophysj/fulltext/S0006-3495(26)03707-0?rss=yes>)
+*Adam Decker, Sarah Veatch* <br>
+Single-molecule membrane-proximal actin (SM-MPAct) probes transiently immobilize upon binding filamentous actin, enabling high-resolution spatiotemporal mapping and quantification of nanoscale cortical dynamics through single-particle tracking and spatial-temporal correlation analysis.
+
+#### [Active thermofluidic transport driven by living microswimmers](<http://arxiv.org/abs/2612.17251v1>)
+*Nilanjan Mondal, Soumitree Mishra, Anupam Sengupta* <br>
+Collective microbial bioconvection enhances spatially averaged heat transfer by up to 31% and local heat transfer in upwelling regions by up to 60%, demonstrating the viability of living microswimmers for sustainable thermal management applications.
+
+#### [A comparative structural framework for channelrhodopsin assembly and functional tuning](<https://www.biorxiv.org/content/10.64898/2026.12.10.772807v1>)
+*Tajima, S.; Fukuda, M.; Kim, S.; Kishi, K. E.; Hososhima, S.; Kuno, T.; Matsui, T. E.; Watanabe, M.; Ikeda, H.; Nishimura, Y.; Fukunaga, A.; Oheda, Y.; Takeno, Y.; Kawakami, K.; Kusakizako, T.; Matsumoto, T.; Oosakaya, A.; Tsunoda, S. P.; Uemura, T.; Liu, K.; Nomura, N.; Iwata, S.; Nureki, O.; Yoshizawa, S.; Kandori, H.; Oka, T.; Kim, Y. S.; Deisseroth, K.; Kato, H. E.* <br>
+Cryo-electron microscopy structures of ten diverse channelrhodopsins elucidate the molecular mechanisms governing domain swapping, ion selectivity, and spectral tuning, enabling the engineering of novel optogenetic tools with record blue- and red-shifted absorption profiles.
+
+#### [Virus Fusion Peptide-Conjugated LNPs Enhance mRNA Delivery by Reducing Endosomal Degradation](<https://www.biorxiv.org/content/10.64898/2026.12.09.772758v1>)
+*Sharma, A.; Divaspati Tripathi, D.; Patil, S.; Parveen, N.* <br>
+Surface functionalization of lipid nanoparticles with cholesterol-conjugated SARS-CoV-2 fusion peptides drives pH-sensitive endosomal membrane escape, avoiding lysosomal degradation to accelerate cytosolic mRNA release and protein translation.
+
+#### [Probing Mitochondrial Bioenergetics Through Optical Fluctuations](<https://www.biorxiv.org/content/10.64898/2026.12.09.772556v1>)
+*Zorikova, E. O.; Nevo, R.; Kamyshinsky, R.; Wolf, S. G.; Seifer, S.; Dalaloyan, A.; Kalinin, I. A.; Nesterov, S. V.; Elbaum, M.* <br>
+Local proton distributions, membrane morphology, and osmotic water balance couple to drive optical fluctuations that change dynamically in response to metabolic energization, medium osmolarity, and proton-gradient dissipation.
+
+#### [From single junctions to networks: margination of rigid particles in blood flow in a low-cost biomimetic microvascular network-on-a-chip](<http://arxiv.org/abs/2612.18283v1>)
+*Mehdi Abbasi, Marc Leonetti* <br>
+Rigid particle margination peaks at an intermediate hematocrit of 20 percent and varies non-uniformly across connected microvessels, continuously increasing through successive arteriolar bifurcations but dropping at venular confluences due to streamline mixing.
+
+#### [Robust kagome superlattice self-assembly via geometric selection](<http://arxiv.org/abs/2612.18520v1>)
+*Ruijian Zhu, Yanting Wang* <br>
+Monomer shapes engineered under specific local geometric conditions prevent kinetic trapping and provide independent control over pore size and shape across molecular to colloidal length scales.
+
+#### [Linoleic acid remodels apolipoprotein E towards a compact, non-aggregating state](<https://www.biorxiv.org/content/10.64898/2026.12.07.771826v1>)
+*Marques, S. M.; Cesnek, J.; Kursit, A.; Eyrilmez, S. M.; Legrand, A.; Rani, K.; Planas Iglesias, J.; Subramanian, M.; Damborsky, J.; Mazurenko, S.; Marek, M.; Prokop, Z.; Bednar, D.* <br>
+Intercalation of linoleic acid into the N-terminal four-helix bundle of unlipidated apolipoprotein E dissolves pre-existing oligomers and halts primary nucleation and aggregate elongation, providing a structural mechanism to mitigate apoE4 neurotoxicity in Alzheimer's disease.
+
+#### [Kinetic-energy distributions of a bead-spring molecule in quasi-equilibrium and dynamically induced conformations](<http://arxiv.org/abs/2612.18239v1>)
+*Tatsuo Yanagita, Tetsuro Konishi* <br>
+Bead-spring molecular kinetic energy follows finite-bath-corrected Maxwell-Boltzmann distributions in flexible chains, broadens into a quasi-equilibrium state with reduced active degrees of freedom in unexcited stiff chains, and becomes noncanonical—described by a convolution of coherent arcsine and thermal densities—under selective longitudinal mode excitation.
+
+#### [Geometric exclusion converts condensate size into a biochemical switch](<https://www.biorxiv.org/content/10.64898/2026.12.09.772621v1>)
+*Yao, R.; Rosen, M. K.* <br>
+Increasing the size of Nephrin-Nck-N-WASP condensates drives switch-like actin assembly by overcoming a spatial exclusion zone generated by initially bound N-WASP molecules, which limits further binding until the condensate expands beyond this scale.
+
+#### [SAmPull: Single-Molecule Amplified Pulldown for High-Throughput Detection of Neurodegenerative Disease Associated Protein Aggregates](<https://www.biorxiv.org/content/10.64898/2026.12.09.772179v1>)
+*Ferguson, R.; Edwards, D. C.; Bak, K. M.; Lee, J.-E.; Pelegrina-Hidalgo, N.; Zhao, T.; Wallace, R.; Cholewa-Waclaw, J.; Evans, J.; Piche, K.; Louwrier, A.; Angers, R.; Downey, P.; Gandhi, S.; Lilienkampf, A.; Saleeb, R.; Horrocks, M. H.* <br>
+Combining multi-well plate surface functionalization with DNA-based fluorescence amplification enables standard, non-specialist microscopes to perform high-throughput, femtomolar-sensitive single-molecule detection of protein aggregates.
+
+#### [On the velocity autocorrelation of interacting odd active particles](<http://arxiv.org/abs/2612.18278v1>)
+*Erik Kalz, Fereydoon Taheri, Christine Selhuber-Unkel, Ralf Metzler* <br>
+Analytical modeling of contact-frame stochastic dynamics shows that odd mobility drives orbital rotations during particle collisions, generating an off-diagonal velocity autocorrelation characterized by multi-timescale fundamental and second-harmonic oscillations that depend on activity, rotational diffusion, and area fraction.
+
+#### [Controlling the room-temperature diffusion of water confined to carbon nanotubes: electric field-induced crystallization versus deformation-induced melting](<http://arxiv.org/abs/2612.14128v1>)
+*Bruno H. S. Mendonça, Glauber W. Pereira, Hélio Chacham, Elizane E. de Moraes* <br>
+Mechanical deformation of carbon nanotubes maintains water mobility under strong axial electric fields by inhibiting the reorganization of the hydrogen-bond network into ordered, ice-like structures.
+
+#### [Nonlinear Odd Elasticity](<http://arxiv.org/abs/2612.12995v1>)
+*Tomas Gillanders, Arash Yavari, Alain Goriely* <br>
+Cauchy elasticity with body torques provides the foundational framework for extending active, asymmetric material response into the nonlinear regime by replacing traditional strain-energy density with a stress-work 1-form, revealing novel mechanical phenomena such as three-dimensional isotropic odd materials.
+
+#### [Coordination-locked entanglement for wave attenuation and impact resistance](<http://arxiv.org/abs/2612.11429v1>)
+*Yuchen Lu, Yimou Fu, Jiahao Wang, Jinye Zhu, Hengkui Xiang, Guodong Nian, Zilong Han, Wei Yang, Shaoxing Qu* <br>
+A pseudoelastic hydrogel with densely constrained polymer networks eliminates plastic yielding to achieve ultra-broadband mechanical energy dissipation alongside rapid shape recovery under repeated high-velocity impacts.
+
+#### [Peptide-pocket concordance identifies protein targets from widespread proteomic responses to small molecules](<https://www.biorxiv.org/content/10.64898/2026.12.07.772103v1>)
+*Zeng, L.; Wang, J.; Tian, L.; Chen, J.; Wang, K.; Hu, Y.; Yu, X.; Lu, M.; Hong, J.; Hong, W.; Zhou, F.* <br>
+Structural scoring of distance-weighted peptide coverage within predicted pockets filters out dispersed, non-specific interactions, enabling single-concentration proteomic screens to match the target-enrichment accuracy of full dose series while using substantially fewer mass spectrometry injections.
+
+#### [Thermomechanical Density Functional Theory of Nanoconfined Electrolytes with Finite-Size Zwitterions](<http://arxiv.org/abs/2612.13234v1>)
+*Yury A. Budkov, Nikolai Kalikin, Petr E. Brandyshev, Victoria Vasileva, Alexey Semenchuk, Ilia Kopanichuk* <br>
+Integrating electrostatic correlations into a thermomechanical density functional model reveals that excluded-volume effects dominate the disjoining pressure of confined zwitterions, while high-concentration discrepancies highlight the necessity of accounting for zwitterionic charge fluctuations.
+
+#### [Learning Emergent Many-Body Defect Interactions through Equivariant Graph Neural Networks](<http://arxiv.org/abs/2612.10808v1>)
+*Samuel Z Khiangte, Soumyadeep Mondal, Sumantra Sarkar* <br>
+Defects in two-dimensional contractile polar active fluids exhibit anomalously slow coarsening driven by emergent many-body forces, wherein local concentration halos around inward asters actively repel neighboring saddles and weaken aster-saddle attraction.
+
+#### [Computational Design Limits of Autonomous Gradient-Seeking DNA Micro/Nanoswimmers Under Brownian and Vascular Constraints](<https://www.biorxiv.org/content/10.64898/2026.12.09.772653v1>)
+*Heiman, T. J.* <br>
+A staged computational falsification framework reveals that candidate DNA swimmer architectures frequently fail under realistic physical constraints, explicit kinetics, and control gates, demonstrating that high numerical performance alone does not guarantee physical realizability or valid causal mechanisms.
+
+#### [Apparent membrane tension and total membrane reservoir regulate microtentacle formation](<https://www.nature.com/articles/s44341-026-00058-2>)
+*Kainka, Lucina, Colina Araujo, Enrique, Veit, Yannic, Grünewald, Mona, Castaño, Geronimo, Yüzgec, Ahmet Furkan, Bahr, Daniel, Santen, Ludger, Shaebani, Reza, Lautenschläger, Franziska* <br>
+Actin cortex destabilization promotes microtentacle growth by weakening membrane–cortex attachment and lowering apparent membrane tension, a mechanism that can be targeted via cholesterol depletion to suppress metastatic potential in cancer cells.
+
+#### [Inferring effective interactions from multicomponent phase coexistence](<https://www.biorxiv.org/content/10.64898/2026.12.10.772934v1>)
+*Athreya, A.; Liu, S.; Zhang, B.* <br>
+A rank-one Flory–Huggins analytical framework maps multicomponent condensate compositions directly to effective pairwise contact energies, successfully capturing cell-type and histone-modification-dependent interactions from experimental nucleosome data.
+
+#### [Interfacial vitrification dominates plant-protein adsorption at air-water interfaces: a paradigm shift with implications for the protein transition](<http://arxiv.org/abs/2612.18830v1>)
+*Wanting Yin, Ployfon Boonkor, Penghui Shen, Mark van Leeuwen, Rajeev Ramesh, Baohu Wu, Egor Bersenev, Jack Yang, Xingfa Ma, Jasper Landman, Leonard Sagis* <br>
+Short-range surface interactions cause plant proteins to form glass-like interfaces rather than two-dimensional gels, indicating that the rational design of plant-based foods must target specific protein surface features rather than traditional gelling behavior.
+
+#### [A Nonperturbative Renormalization Group approach to crystalline membranes under stress](<http://arxiv.org/abs/2612.13238v1>)
+*O. Coquand, D. Mouhanna* <br>
+Scale-dependent elastic couplings across both fixed-stress and fixed-extension ensembles determine the characteristic-length exponents, finite-size scaling of the buckling threshold, and the strong-tension crossover to conventional elasticity.
+
+#### [Fisher Information Geometry and Scaling of Nonequilibrium Phase Transitions in Active Matter](<http://arxiv.org/abs/2612.11271v1>)
+*Yuewei Du, Bing Yang, Fanlong Meng, Weikang Wang* <br>
+The Fisher information matrix acts as a model-free generalized susceptibility that maps critical manifolds through its eigenstructure and exhibits quadratic system-size scaling at discontinuous phase boundaries.
+
+#### [Exploring the impact of triethylammonium maleate on UOX activity and stability](<https://www.nature.com/articles/s41598-026-83459-6>)
+*Fouladi, Shahrzad, Torkzadeh-Mahani, Masoud, Hosseini, Reza Haji, Hamidian, Hooshang, Molaakbari, Elaheh* <br>
+Triethylammonium maleate stabilizes uricase by promoting a more compact, less fluctuating enzyme conformation that significantly reduces thermal inactivation rates at elevated temperatures.
+
+#### [Polar Order and Chiral Modulations in Nematics](<http://arxiv.org/abs/2612.17723v1>)
+*Edward T. Samulski, Alexandros G. Vanakaras, Demetri J. Photinos* <br>
+The nano-modulated polar-twisted nematic ($N_{PT}$) phase arises from packing-driven molecular arrangement rather than spontaneous elastic deformations, providing the structural foundation upon which continuum elasticity creates microscale chiral superstructures.
+
+#### [A surface-conditioned drifting model for predicting orderedwater in protein structures](<https://www.biorxiv.org/content/10.64898/2026.12.09.772535v1>)
+*Shi, Z.; Jiang, X.; zheng, X.; Li, Y.; Shi, R.; Yang, Z.* <br>
+MasifWater outperforms existing computational methods by accurately predicting pre-bound and bridging water molecules across protein surfaces and interfaces while aligning with the underlying physical determinants of hydration.
+
+#### [Geometric frustration as a morphogenetic mechanism of protein crystals in demosponges](<http://arxiv.org/abs/2612.13177v1>)
+*A. J. Samuel, S. Meiri, E. Bellec, S. Leake, N. Charpentier, J. C. Weaver, D. Karpov, D. Pohl, E. Efrati, I. Zlotnikov* <br>
+Internal strain measurements within twisted macromolecular cores reveal an orientation-dependent elastic coupling that generates pronounced strain inhomogeneity and drives longitudinal shape variations during skeletal growth.
+
+#### [Cell-cell friction organizes single-cell chiral activity into multicellular chirality](<http://arxiv.org/abs/2612.16130v1>)
+*Ryohei Nishizawa, Tomoki Ishibashi, Goshi Ogita, Tatsuo Shibata* <br>
+Adhesion strength determines the direction of collective cell doublet rotation by altering the balance of velocity-dependent frictional forces that transmit chiral motion across cell-cell interfaces.
+
+#### [A differential geometry of gene regulatory networks](<http://arxiv.org/abs/2612.12288v1>)
+*Joseph A. Landsittel, Gabriel L. Salmon, Rob Phillips, Madhav Mani* <br>
+Distance metrics applied to gene expression space bridge abstract landscape models with explicit molecular dynamics, demonstrating how non-gradient flows tune cellular functionality, timing, and noise.
+
+#### [Simulated 5-HT2A receptor activation accounts for the high complexity of brain activity during psychedelic states](<https://www.nature.com/articles/s41598-026-67805-2>)
+*Martin, Hugo M., Cofre, Rodrigo, Destexhe, Alain* <br>
+A multiscale brain model incorporating 5-HT2A-mediated reductions in leak potassium conductances accurately replicates empirical psychedelic dynamics, demonstrating an increase in spontaneous complexity alongside reduced alpha power while preserving perturbational complexity.
+
+#### [Frustrated neurons: Biophysical realization of incompatible timing](<http://arxiv.org/abs/2612.11490v1>)
+*Bennett Lamb, Brandon B. Le* <br>
+Phase reduction and network simulations of FitzHugh-Nagumo, Izhikevich, and Rulkov neurons show how synaptic delays and reversal potentials produce competing phase preferences that drive lag circulation and non-gradient dynamics in triangular and kagome architectures.
+
+#### [Coupled sidechain and backbone dynamics adjacent to active site tune substrate positioning in a de novo Kemp eliminase](<https://www.biorxiv.org/content/10.64898/2026.12.07.771984v1>)
+*Adornato, G. M.; Bhattacharya, S.; Bergmann, L.; Chen, Y.; Fraser, J. S.; Korendovych, I. V.; Yang, Y.; Liu, P.; DeGrado, W. F.* <br>
+The key evolutionary substitution I12F optimizes catalytic efficiency by forming a CH hydrogen bond with the Asp49 base and thermodynamically coupling Phe12 rotamers to helix dynamics, driving catalysis through molecular recognition rather than intrinsic substrate reactivity.
+
+#### [The influence of counterion and pH on the structure of adsorbed chitosan at high ionic strength](<http://arxiv.org/abs/2612.18275v1>)
+*Stephen H Donaldson, Lionel Bureau, Fabien L{é}onfort{é}, Andrew J. Greaves, Gustavo S. Luengo* <br>
+Reversible layer swelling and steric repulsion at the interface are dictated by pH-driven changes in backbone protonation and monomer redistribution, whereas counterion identity exerts minimal influence on film architecture.
+
+#### [Kovacs memory in generalized Langevin dynamics: Signatures and timescales](<http://arxiv.org/abs/2612.11231v1>)
+*André Degro, Joachim Dzubiella* <br>
+A minimal generalized Langevin framework connects memory kernel structures to distinct Kovacs response signatures, peak delays, and nonmonotonic amplitudes, enabling the extraction of hidden dynamic timescales and prediction of relaxation behavior from experimental nanoparticle and colloidal data.
+
+#### [Multicolor Electron Microscopy via Molecular Cathodoluminescence](<https://www.biorxiv.org/content/10.64898/2026.12.08.772419v1>)
+*Abdul Rehman, S.; Saha Roy, D.; Conway, J. B.; Paniccia, G.; Deng, R.; Elya, C.; Prigozhin, M. B.* <br>
+Small-molecule fluorescent dyes function as cathodoluminescent probes that enable simultaneous, intrinsically registered molecular and ultrastructural imaging of biological specimens beyond the optical diffraction limit.
+
+#### [T cells interacting with their cellular targets form signaling microvillar contacts that locally exclude CD45](<https://www.nature.com/articles/s41467-026-79318-7>)
+*Kotowski, Mateusz, Heraghty, Daniel F., Körbel, Markus, Banik, Debasis, Zhang, Ziwei, Kedia, Shekhar, Fu, Bin, McColl, James, Li, Bing, Clarke, Joseph, Fellermeyer, Martin, Lui, Yuan, Bossi, Giovanna, Cole, David K., Chen, Haoqi, Basiarz, Ewa, Sharma, Sumana, Petsalaki, Evangelia, Tape, Christopher J., de Wet, Ben, Lee, Steven F., Santos, Ana Mafalda, Klenerman, David, Davis, Simon J.* <br>
+Minute, adhesion-stabilized contacts initiate T-cell activation through subtle local shifts in kinase and phosphatase balances, inducing potent target cell killing with minimal global signaling changes while preserving antigen discrimination.
+
+#### [Polymer Dynamics in Low-$cis$ Polybutadiene Probed by Diamagnetic Muon Spin Relaxation: Molecular Weight Dependence](<http://arxiv.org/abs/2612.16162v1>)
+*S. Takeshita, H. Okabe, M. Hiraishi, K. M. Kojima, A. Koda, H. Seto, F. L. Pratt, T. Masui, N. Wakabayashi, R. Kadono* <br>
+Decreasing molecular weight enhances local chain packing density, elevates the onset temperature of microscopic molecular motion, and induces cooperative Johari-Goldstein relaxation processes in the short-chain regime.
+
+#### [Polydispersity manifestation on conformational properties of star polymers](<http://arxiv.org/abs/2612.18402v1>)
+*Ostap Kalyuzhnyi, Khristine Haydukivska* <br>
+Increasing arm-length dispersity expands both the relative size and conformational asymmetry of the macromolecules, with the effect becoming significantly more pronounced in stars with a larger number of arms.
+
+#### [Strong ion partitioning at diffuse liquid-liquid interfaces in lattice-Boltzmann electrokinetics](<http://arxiv.org/abs/2612.17116v1>)
+*Alexander Reinauer, Christian Holm* <br>
+The Scharfetter-Gummel flux scheme enables accurate, momentum-conserving lattice-Boltzmann simulations of high transfer-energy ion transport across narrow interfaces using a single update per fluid step.
+
+#### [A temporal hierarchy determines epigenetic aging](<https://www.nature.com/articles/s43587-026-01268-y>)
+*Ciarchi, Matteo, Simons, Benjamin D., Rulands, Steffen* <br>
+Dynamic changes in DNA methylation translate fast molecular events into slow physiological aging through a three-level cascade spanning millisecond enzymatic interactions, multi-week steady-state convergence, and multi-decade stochastic transitions between these states.
+
+#### [Light-Driven Janus Rafts Transport Nearby Oil Droplets at an Air-Water Interface](<http://arxiv.org/abs/2612.12495v1>)
+*Airi N. Kato, Xiang Wang, Jean-Michel Rampnoux, Hamid Kellay* <br>
+Interfacial coupling enables active colloidal assemblies to remotely steer, manipulate, and coalesce separated liquid droplets through targeted illumination.
+
+#### [Order-to-disorder transition in 2D polydisperse colloids](<http://arxiv.org/abs/2612.11225v1>)
+*Lucio Mauro Carenza, Oskar Harber, Giuseppe Gonnella, Job H. J. Thijssen, Davide Marenduzzo* <br>
+Quasi-long-range orientational order breaks down above a critical size variation of 7–9%, yielding disordered phases that transition from dynamically arrested, glass-like states at high densities to mobile, fluid-like states at lower densities or higher size variations.
+
+#### [A novel quadruplex-triplex hybrid structure in a codeine aptamer defines an uncharted pseudo-G-quadruplex scaffold](<https://www.biorxiv.org/content/10.64898/2026.12.08.772168v1>)
+*Vianney, Y. M.; Chao, E. H. P.; Johnson, P. E.; Martins, J. C.* <br>
+An autonomous DNA domain composed of two G-tetrads and a GCGC quartet binds its target at the interface of the two structural regions, providing a molecular basis for distinguishing codeine from closely related compounds such as morphine.
+
+#### [Closing the Loop: Enabling Cyclization in AlphaFold 3 for Protein-Cyclic Peptide Complex Modeling](<https://www.biorxiv.org/content/10.64898/2026.12.07.771887v1>)
+*Niu, K.; Zhan, R.; Xu, Y.; Huang, J.* <br>
+Integrating residue-level amino acid information with cyclization chemistry in input representations overcomes the conformational sampling limitations of SMILES-based approaches, significantly improving the accuracy of predicted peptide backbone structures and target binding poses.
+
+#### [How Coupling Symmetry Shapes Collective Dynamics in Phase Variables](<http://arxiv.org/abs/2612.18717v1>)
+*Albert von Kenne, Benjamin M. Friedrich, Oleh E. Omel'chenko, Markus Bär* <br>
+Nonreciprocal phase couplings decompose into action-reaction components that drive relaxation toward ordered patterns and equal-action components that inject nonequilibrium activity and topological defects, driving an order-disorder transition that is independent of spatial reflection symmetry.
+
+#### [Percolation and contact correlations in fractal polymer networks](<http://arxiv.org/abs/2612.13591v1>)
+*Artem Vergazov, Vladimir Palyulin, Kirill Polovnikov* <br>
+Spatial correlations in polymer contact networks strongly suppress global percolation while driving an early, linear growth of cycle-closing contacts due to a finite local probability of triangle closure.
+
+#### [Shape Switching and Bistability in Freely-Jointed Magneto-Responsive Colloidal Structures](<http://arxiv.org/abs/2612.18779v1>)
+*Julio Melio, Jonas Elschner, Daniela J. Kraft* <br>
+Four-particle superparamagnetic rings transition from simple co-rotation to spontaneous switching between two stable diamond conformations above a critical magnetic field frequency, demonstrating how topological constraints can be leveraged to design soft reconfigurable materials.
+
+#### [Roadmap for adaptive wetting](<http://arxiv.org/abs/2612.12822v1>)
+*Sebastian Aland, Bruno Andreotti, Rodrique G. M. Badr, Sissi de Beer, Gissela Constante, Tatiana Gambaryan-Roisman, Josua Grawitter, Mohammad Ali Hormozi, Leonid Ionov, Stefan Karpitschka, Regine von Klitzing, Nikolai Kubochkin, Florian Kummer, Sabine Ludwigs, Mona Meltschoch, Chen Miao, Marcel Mokbel, Marcus Müller, Dirk Peschka, Amin Rahimzadeh, Ilia Sadilov, Raphael Saiseau, Friederike Schmid, Marcello Sega, Jacco H. Snoeijer, Holger Stark, Holger Steeb, Uwe Thiele, Florian Voss, Lucia Wesenberg* <br>
+Dynamic liquid-substrate reconfigurations require a unified framework bridging continuum hydrodynamics, statistical physics, and molecular simulations to achieve predictive control over switchable wettability and spatio-temporal interfacial patterning.
+
+#### [Characterizing the dynamics of an intrinsically disordered protein by NMR: the case of the proline rich C-terminal tail of ErbB2](<https://www.biorxiv.org/content/10.64898/2026.12.07.771889v1>)
+*Pinet, L.; Bartkevihi Di Piero, L.; van Heijenoort, C.* <br>
+Step-by-step protocols detail the complete experimental workflow for NMR analysis of intrinsically disordered protein regions, covering sample preparation, experiment setup, and the construction of data-driven conformational ensembles.
+
+#### [Soft interactions in crowded intracellular environments stabilize the metastable state of proteins](<https://www.biorxiv.org/content/10.64898/2026.12.07.772125v1>)
+*Rioual, E.; Ikeya, T.; Kubo, S.; Kato, S.; Tagishi, R.; Trylska, J.; Sugita, Y.; Ito, Y.* <br>
+Electrostatic interactions with protein-based crowders like bovine serum albumin stabilize the metastable open-core conformation of the GB1 protein, whereas hydroxyl-mediated contacts with carbohydrate crowders like Ficoll maintain its closed-core structure.
+
+#### [Exact non-Gaussian charge fluctuations of confined electrolytes](<http://arxiv.org/abs/2612.15154v1>)
+*Pierre Illien, David T. Limmer, Benjamin Rotenberg* <br>
+A minimal-dissipation variational principle yields the full statistics of time-integrated electrode charge in electrolytic cells, demonstrating that bulk-to-double-layer counterion exchange causes the fourth cumulant to change sign at $κL\simeq3.75$ and allowing the nonlinear dynamics of double layers to be probed without an applied voltage.
+
+#### [Activation of the bridge-like lipid transfer protein Atg2 by Atg1-mediated phosphorylation.](<https://doi.org/10.1038/s44318-026-00995-7>)
+*Achleitner S, Tulli S, Claveras Cabezudo A, Schuschnig M, Baumann V, Schmid M, Hummer G, Martens S.* <br>
+Phosphorylation of two N-terminal serines in Atg2 triggers its membrane binding and opens its hydrophobic channel, enabling it to bridge ER-localized Atg1-Scs2 complexes with Atg9 vesicles to drive lipid flux during autophagosome biogenesis.
+
+#### [Spider silk fibers: A unified micromechanical framework across molecular alignments and species](<http://arxiv.org/abs/2612.16261v1>)
+*Renata Olivé, José Pérez-Riguero, Gustavo Victor Guinea, Noy Cohen* <br>
+Decoupling tensile behavior into elasto-plastic hydrogen-bond dissociation and entropic chain stretching reveals how microstructural parameters govern mechanical variability, enabling the predictive design of bioinspired fibers.
+
+#### [Thermal Relaxation, Glassy Dynamics, and Collision Connectivity in Hard Sphere Systems](<http://arxiv.org/abs/2612.12025v1>)
+*Matthew Kafker, Gary G. Louw, Xerxes D. Arsiwalla* <br>
+The rapid formation of an Erdős–Rényi-like giant interaction network occurs on a timescale far preceding thermal energy redistribution and structural relaxation, establishing a distinct hierarchy of dynamic processes across fluid, crystalline, and glassy regimes.
+
+#### [Chirality and Diameter Selection in Peptide Nanotubes Arising from Microscopic Lattice Shear](<http://arxiv.org/abs/2612.10997v1>)
+*Li Deng, Yanting Wang* <br>
+A geometric-compatibility theory demonstrates that microscopic lattice shear breaks curvature-inversion symmetry to lock pitch angles, accurately predict terminal nanotube dimensions, and allow mesoscopic ribbon morphology to serve as a direct probe of molecular-scale packing.
+
+#### [Mechanical regulation and mechanical response of astrocyte under inflammation](<https://www.biorxiv.org/content/10.64898/2026.12.09.772777v1>)
+*Huang, M.; Kashefi, A.; Litteken, C.; Hashim, R.; Berger, E.; Saif, M. T. A.* <br>
+Extracellular matrix stiffness and microglial factors enhance astrocyte force generation and reactive gene expression, leading to persistent matrix deformations that can alter the mechanical microenvironment of surrounding neurons.
+
+#### [Structural and biophysical characterization of human cerebroside sulfotransferase catalytic domain](<https://www.nature.com/articles/s41598-026-76748-7>)
+*Singh, Nivedita, Singh, Anil Kumar* <br>
+An optimized detergent-assisted solubilization protocol using N-Lauryl sarcosine and Triton X-100 yields a stable, monodisperse catalytic domain with a mixed α/β architecture, establishing a framework for substrate reduction therapy targeting metachromatic leukodystrophy.
+
+#### [Prematurity, Ventilation, and Recovery: Fetal Lung Epithelial Cell Monolayer Dysfunction Caused by Positive Pressure Gradients](<https://www.biorxiv.org/content/10.64898/2026.12.07.771881v1>)
+*Naumann, J.; Ulrich, D.; Peukert, T.; Thome, U. H.; Zink, M.; Laube, M.* <br>
+Positive pressure applied independently of mechanical strain causes partially reversible, mechanically induced damage to fetal lung epithelial barriers and impairs ENaC-mediated sodium transport, with injury severity modulated by surfactant presence, oxygen levels, and culture conditions.
+
+#### [Counting spatially unresolved fluorophores by modeling potential-dependent blinking kinetics](<https://www.biorxiv.org/content/10.64898/2026.12.09.772450v1>)
+*Zhang, L.; Yang, Y.; Ma, Y.; Tilley, R.; Gooding, J. J.* <br>
+An input-driven hidden Markov model accounts for applied voltage sequences and exposure-time state dynamics to accurately quantify molecular stoichiometry within crowded fluorescence spots, outperforming conventional passive counting techniques.
+
+#### [Minimizing Entropy Production at Fixed Transport Current via Force Geometry](<http://arxiv.org/abs/2612.15089v1>)
+*Erez Aghion, Swetamber Das* <br>
+Optimizing the covariance between external and information-theoretic forces minimizes net force variance, reducing thermodynamic dissipation at a fixed particle current beyond linear response or steady-state regimes.
+
+#### [Statistical mechanics of the Krebs cycle reversal](<http://arxiv.org/abs/2612.18089v1>)
+*Sahraoui Chaieb, Romain Attal* <br>
+An open autocatalytic ring model demonstrates that the directional transition is a smooth crossover without hysteresis rather than a nonequilibrium phase transition, occurring when intermediate leakage exceeds feed input.
+
+#### [A quantitative approach to characterize and predict cell death and cell population recovery from β-lactam treatments](<https://www.nature.com/articles/s41467-026-79548-9>)
+*Andreani, Virgile, Gross, Viktoriia, Frusteri Chiacchiera, Angelica, You, Lingchong, Glaser, Philippe, El Meouche, Imane, Batt, Gregory* <br>
+A mechanistic growth-fragmentation model incorporating cellular heterogeneity, filamentation, and enzymatic degradation accurately predicts bacterial survival dynamics across varying treatment schedules to reveal non-trivial optimal dosing strategies.
+
+#### [Intrinsically Disordered Regions Shape the Conformational Landscape of Transcription Factor Homo-oligomerization on DNA](<https://www.biorxiv.org/content/10.64898/2026.12.10.772252v1>)
+*Povolotskii, M.; Oren, H.; Ram, O.; Lukatsky, D.* <br>
+DNA GC-content regulates N-terminal domain swapping in Smad1 homotetramers via an intrinsically disordered linker, giving rise to two distinct *in vivo* genomic binding modes.
+
+#### [Extensibility-enriched constant shear viscosity polymer solutions with distinct pinching dynamics and extensional rheology](<http://arxiv.org/abs/2612.17842v1>)
+*Cheryl Lynn Slykas, Louis Broñoso Edaño, Miriam Jabr, Bader Hasan, Damien Christian Vadillo, Vivek Sharma* <br>
+Adding small fractions of ultrahigh-extensibility polymers to low-extensibility solutions strongly enhances and tunes their elastocapillary pinching dynamics, extensional relaxation times, and transient extensional viscosity without introducing measurable torsional elasticity.
+
+#### [Scattering and transport of mammalian sperm in confined circular obstacle lattices](<http://link.aps.org/doi/10.1103/txvp-2jp8>)
+*Ali Karimi, Xieergai Jiang, and Alireza Abbaspourrad* <br>
+Complex microstructured environments guide cell transport through a delicate interplay between self-propulsion, surface interactions, and physical confinement.
+
+#### [Capture and Release Driven by Reversible Compaction of Silicified DNA Origami Crystals in Water-Ethanol Mixtures](<https://www.biorxiv.org/content/10.64898/2026.12.08.772244v1>)
+*Baptist, A.; Kammerbauer, T.; Kammerer, N.; Nickel, B.; Heuer-Jungemann, A.* <br>
+Ethanol-induced contraction of silica-stabilized DNA frameworks enables the entrapment of macromolecular cargo, which is subsequently released upon rehydration and structural re-expansion in an aqueous environment.
+
+#### [From Structure to Motion: Mechanism and Diversity in the Kinesin Family](<https://doi.org/10.1002/cm.70230>)
+*Hernando Sosa* <br>
+Family-specific structural elements regulate transitions among three core motor domain conformations, tuning a shared ATPase cycle to drive specialized outputs ranging from processive stepping to microtubule depolymerization.
+
+#### [Influence of Non-Specific Surface Adhesion on the Shape and Microrheology of Red Blood Cells](<https://www.cell.com/biophysj/fulltext/S0006-3495(26)03732-X?rss=yes>)
+*Agathe Nidriche, Delphine Débarre, Claude Verdier* <br>
+Poly-L-Lysine-mediated substrate attachment during Atomic Force Microscopy alters red blood cell mechanics, explaining the wide discrepancies in literature-reported Young’s modulus values.
+
+#### [Dual Knotting Pathways in MJ0366: β-Sheet Strength Shape Folding Mechanisms](<https://www.cell.com/biophysj/fulltext/S0006-3495(26)03729-X?rss=yes>)
+*Pradipta Kumar Das, Ritacheta Sen, Biman Jana* <br>
+Folding temperature and contact-map definitions govern the dual knotting pathways of the protein in coarse-grained structure-based simulations.
+
+#### [A matrix-free differentiable framework for soft elastohydrodynamic lubrication](<http://arxiv.org/abs/2612.11544v2>)
+*Jacopo Bilotto, Joaquin Garcia-Suarez, Jean-François Molinari* <br>
+A GPU-accelerated combination of FFT boundary element and finite volume methods leverages automatic differentiation to enable energy-stable forward simulations and gradient-based shape optimization across diverse contact regimes with up to 268 million degrees of freedom.
+
+#### [Spontaneous Lipid Vesicle Formation Inside a Droplet Through an Evaporation-Hydration Cycle](<http://arxiv.org/abs/2612.13576v1>)
+*Robab Jahangir, Yufeng Zhai, Vaishnav B, Sarathlal Koyiloth Vayalil, Stephan V. Roth, Vahid Nasirimarekani* <br>
+Coffee-ring formation during droplet drying arranges lipids into ordered bilayers, which subsequently expand into giant vesicles and myelin figures through hydration-induced solutal Marangoni flow and mechanical stress.
+
+#### [Allosteric Disruption of DNA-Contacting Loops in CMG Helicase Distinguishes a Potent Inhibitor from a Weaker Analog](<https://www.biorxiv.org/content/10.64898/2026.12.07.771954v1>)
+*Mizgalska, K.; Gavrilovskaia, M.; Xiang, S.; Craig, K. C.; Tantak, M.; Tran, T. H.; Lawrence, N. J.; Lawrence, H. R.; Chen, K.-C.; Alexandrow, M. G.; Guida, W. C.; Karolak, A.* <br>
+Coumermycin A1 inhibits human CMG helicase more potently than Methylbiocin because its broader MCM3/7 cleft contacts more strongly amplify the allosteric disruption of dynamic correlation routes to MCM4 and MCM6 DNA-contacting loops.
+
+#### [SOFIA: An AI agent for dynamical particle simulations, from scientific objective to validated complex materials](<http://arxiv.org/abs/2612.16800v1>)
+*Narges Mirdamadi, Paniz Haghighi, Achuth Chandrasekhar, Amir Barati Farimani, Safa Jamali* <br>
+Integrating physically grounded validation with large language models enables autonomous execution and fault diagnosis of soft-matter simulations, revealing that physical protocol choices—rather than generated code—are the primary sources of error.
+
+#### [Electrolyte-mediated interaction between charged surfaces at constant electrolyte chemical potential: Effects of surface dielectric constant and reservoir salt concentration](<http://arxiv.org/abs/2612.14999v1>)
+*Alexandre P. dos Santos, Xianfeng He, Roland R. Netz* <br>
+Lowering the dielectric constant of confining charged surfaces reduces the number of gap-confined ions while significantly enhancing surface-surface pressure, achieving quantitative agreement with experimental measurements on silica.
+
+#### [Modified Poisson-Boltzmann theory for electrolytes confined between planar conductors](<http://arxiv.org/abs/2612.14984v1>)
+*Alexandre P. dos Santos, Yan Levin* <br>
+An excess ion-wall interaction potential accounting for image-charge attraction and screening-atmosphere distortion enables the accurate prediction of interfacial ion accumulation and non-monotonic depletion, matching benchmark Monte Carlo simulations across a wide range of system conditions.
+
+#### [A quantitative framework dissects collective heat avoidance in <i>Drosophila melanogaster</i>](<https://elifesciences.org/articles/108515>)
+*Ali Sadighi, Ehsan Hosseinian, Sara Jahedazad, Tayebeh Minaei, Zeinab Moradi* <br>
+Antennal sensory inputs enable predictive boundary steering and modulate temperature-dependent social dynamics, while alternative thermosensory pathways preserve overall heat avoidance when antennal function is lost.
+
+#### [Equilibrium complex crystals from strongly polydisperse hard spheres](<http://arxiv.org/abs/2612.13236v1>)
+*Lotte Meilof, Laura Filion, Frank Smallenburg* <br>
+Increasing particle size variation destabilizes the face-centered cubic phase in favor of complex structures like MgZn$_2$ and ico-NaZn$_{13}$, where local crystallographic environments sort the particles into multimodal size distributions.
+
+#### [Mechanical Homeostasis of Cortex Deformability - The Role of Actin and Myosin II Isoforms](<https://www.biorxiv.org/content/10.64898/2026.12.08.772171v1>)
+*Klatt, N.; Wecken, P.; Mukherjee, S.; Mauperin, M.; Oswald, T. A.; Citi, S.; Janshoff, A.* <br>
+Apical cortical mechanics in polarized epithelial cells depend on the specific identities of actin and non-muscle myosin II isoforms rather than their overall abundance, meaning compensatory upregulation of alternate isoforms fails to maintain mechanical homeostasis.
+
+#### [Catalytic Function of an Intrinsically Disordered Protein](<https://www.nature.com/articles/s41467-026-80304-2>)
+*Lyalina, Tatiana, Paim, Lia Mara Gomes, Da Silva, Luiz Eduardo, Bechstedt, Susanne* <br>
+A 284-amino acid intrinsically disordered domain of cytoskeleton-associated protein 2 (CKAP2) catalyzes both microtubule polymerization and depolymerization without direct tubulin binding through a transition-state-based mechanism.
+
+#### [Antibodies arrest dengue virus serotype 2 fusion at the pre-hemifusion stage: Insights from a unified kinetic model](<https://www.biorxiv.org/content/10.64898/2026.12.09.772784v1>)
+*SHARMA, K. K.; Zhu, S.; Min, J. L. H.; MacAry, P. A.; Wohland, T.* <br>
+Antibody-mediated restriction of envelope-protein flexibility arrests viral fusion during early pre-hemifusion transitions, establishing a mechanistic framework to classify and optimize dengue therapeutics based on the specific entry steps they perturb.
+
+#### [Dissecting the effects of calcium and temperature on the structural gating transitions of a mammalian TRPM5 channel](<https://www.biorxiv.org/content/10.64898/2026.12.09.772601v1>)
+*Karuppan, S. J.; Jara-Oseguera, A.; Zubcevic, L.* <br>
+Warm temperatures and intracellular calcium synergistically enable channel gating by progressively tightening a cytoplasmic "rib helix" interface that directly couples the cytoplasmic and transmembrane domains.
+
+#### [Structural changes in the human mitochondrial transporter ABCB10 under turnover and transport conditions revealed by infrared difference spectroscopy](<https://www.biorxiv.org/content/10.64898/2026.12.07.771356v1>)
+*Strothenke, C.; Bockhorn, H.; Künne, R.; Rudack, T.; Kottke, T.* <br>
+ATP binding and hydrolysis induce nucleotide-binding domain dimerization, transmembrane helix kinking, and increased surrounding lipid dynamics, accompanied by slow phosphate product release and rapid biliverdin substrate export.
+
+#### [An intermediate conformational landscape links active and repressive states of PPARγ](<https://www.biorxiv.org/content/10.64898/2026.12.08.771963v1>)
+*Giridhar, M. N. K.; Rosenberg, J.; Hondros, A. D.; Miller, C. A.; MacTavish, B.; Shang, J.; Zhu, D.; Griffin, P. R.; Kamenecka, T. M.; Kojetin, D. J.* <br>
+Transient partial unfolding of the apo PPARγ ligand-binding domain exposes its orthosteric pocket to establish a conformational gating mechanism that regulates helix 12 rearrangement and ligand entry.
+
+#### [Molecular insights into the interactions of bovine serum albumin with 3-methyl-1H-phenyl-1H-pyrazole-5-amine using multi-spectroscopic and molecular simulation studies](<https://www.nature.com/articles/s41598-026-83661-6>)
+*Zallou, Parisa, Pazhang, Yaghub, Nemati-Kande, Ebrahim* <br>
+The phenyl pyrazole derivative spontaneously binds to Site II of bovine serum albumin via static quenching driven predominantly by hydrogen bonds and van der Waals forces, forming a structurally stable complex.
+
+#### [Unraveling HupA-RaiZ RNA Duplex Recognition and Stabilization by ProQ Using Molecular Dynamics and Enhanced Sampling Simulations](<https://www.biorxiv.org/content/10.64898/2026.12.08.772135v1>)
+*Singh, S.; Singh, S.; Dutta, T.; Karmakar, T.* <br>
+The bacterial protein ProQ stabilizes the partially opened HupA-RaiZ RNA duplex through a two-stage binding process that anchors the duplex to an electropositive protein surface, significantly reducing backbone fluctuations at frayed ends while maintaining overall base pairing.
+
+#### [Uncovering the cryptic dual-anchor mechanism underlying exceptional membrane stability of α-hemolysin](<https://www.pnas.org/doi/abs/10.1073/pnas.2621954123?af=R>)
+*Ziyi Wang, Guobin Song, Guojin Tang, Ruishi Wang, Yinying Meng, Fang Tian, Xuan Ding, Shuo Huang, Peng Zheng* <br>
+Two newly identified membrane-interacting regions within the rim domain work cooperatively with the transmembrane β-barrel stem to anchor α-hemolysin to lipid bilayers, providing the structural basis for its exceptional stability.
+
+#### [Embodied intelligence enables agentic automation in microscopy](<https://www.nature.com/articles/s41592-026-03312-6>)
+*Huang, Gang, Zhang, Zhengyang, Zhuang, Songlin, Yu, Xinghu, Wu, Yang, Li, Zhan, Liu, Zhitai, Lu, Zhihui, Tong, Mingsi, Zhang, Li, Gao, Huijun* <br>
+Translating general-purpose artificial intelligence into physical microscope control creates a closed-loop framework that dynamically explores sample contexts, identifies target regions, and optimizes imaging parameters for complex scientific missions.
+
+#### [Super-resolution imaging of flat-mounted whole mouse retinal pigment epithelium using single-molecule localization microscopy](<https://www.biorxiv.org/content/10.64898/2026.12.10.773053v1>)
+*Hao, X. D.; Brenner, B.; Zhang, H. F.* <br>
+Optimized immunofluorescence protocols achieve a 19–40 nm resolution across key intracellular targets in intact tissue, revealing nanoscale subcellular architecture previously unresolvable by confocal microscopy.
+
+#### [Inward opening pathway for substrate translocation in MFSD2A transporter and its inhibition by Lithium](<https://www.biorxiv.org/content/10.64898/2026.12.10.773056v1>)
+*Gil dos Santos Silva Rosa, M. M.; Das, A.; Alvarenga, O.; Ivanic, A.; Gil-Iturbe, E.; Moon, A.; Kloss, B.; Parrott, A. M.; Cater, R. J.; Mancia, F.; Quick, M.; Khelashvili, G.* <br>
+Transition to the inward-facing state requires a substrate tail orientation switch triggered by sodium unbinding from residue E312, whereas lithium inhibits transport by binding E312 with fivefold higher affinity and trapping the substrate.
+
+#### [Molecular insights into the electronic and spectroscopic properties of amino acid hydration](<https://www.nature.com/articles/s41598-026-78194-x>)
+*Ibrahim, Medhat A., Amin, Khaled S., Elhaes, Hanan* <br>
+First-shell water interactions at carboxyl and amide functional groups enhance the chemical reactivity, molecular polarizability, and thermodynamic stability of polar amino acids through the formation of stabilizing non-covalent hydrogen bonds.
+
+#### [Antagonistic ligands lock the insulin receptor in an alternative apo-state](<https://www.nature.com/articles/s41467-026-79942-3>)
+*Polák, Martin, Selicharová, Irena, Pinkas, Matyáš, Garre Hernández, María Soledad, Fabre, Benjamin, Lubos, Marta, Žáková, Lenka, Reguera, David Pajuelo, Procházka, Jan, Grzybek, Michal, Schäfer, Ingmar B., Coskun, Ünal, Jiráček, Jiří, Nováček, Jiří* <br>
+Antagonist binding between the L1 and FnIII-1’ domains stabilizes a metastable, ∩-shaped inactive state that holds the membrane-proximal FnIII-3 domains over 10 nanometers apart to block transmembrane signal transduction.
+
+#### [RNAtwine: predicting conformers and complexes of RNA nanostructures from their design](<https://www.biorxiv.org/content/10.64898/2026.12.07.772020v1>)
+*Geary, C.; Göpfrich, K.* <br>
+A coarse-grained elastic model calibrated to single-molecule mechanics converts designed RNA blueprints into energy-ranked conformers and multimers that accurately match experimental cryo-EM structures.
+
+#### [Mechanical tension and conformational switching jointly govern programmed -1 ribosomal frameshifting](<http://arxiv.org/abs/2612.18462v1>)
+*Qiangzeng Huang, Gang Chen, Chi Xiong* <br>
+A stochastic kinetic framework unifies previously conflicting experimental datasets onto a single universal curve by providing a mathematical model that integrates mRNA unfolding force, conformational equilibrium, and ribosome translocation kinetics.
+
+#### [Mechanism of phosphoinositide regulation of lysosomal pH through inhibition of ClC7](<https://www.nature.com/articles/s41594-026-01954-w>)
+*Hilton, Jacob K., Lin, Yifei, Sefah, Eric, Deme, Justin C., Parker, Joanne L., Langton, Matthew J., Grabe, Michael, Lea, Susan, Newstead, Simon, Mindell, Joseph A.* <br>
+Binding of PtdIns(3,5)P2 remodels the ClC7 transporter by inducing a close association between its cytosolic and transmembrane domains, whereas disease-causing mutations impair this lipid binding to prevent inhibition and cause hyperactive transport.
+
+#### [Emergence of Lognormal and Power-Law Distributions in Avalanche Processes in Liquid Foams](<http://arxiv.org/abs/2612.18770v1>)
+*Supreeth Sundar, Christopher Ness, John R. Royer, Vasileios Koutsos* <br>
+Stress redistribution and energy dissipation across evolving bubble networks drive an age-dependent transition from lognormal to power-law force drop statistics during liquid foam bridge breakup.
+
+#### [Dimeric architecture and membrane thinning govern substrate recognition by human signal peptide peptidase](<https://www.nature.com/articles/s41467-026-80313-1>)
+*Bryant, Owain J., Sergejevs, Nikita, Fiorin, Giacomo, Robson-Tull, Jacob, Deme, Justin C., Forrest, Lucy R., Carvalho, Pedro, Lea, Susan M.* <br>
+Movement of a latch helix during substrate engagement forces target peptides into a tilted helix–unwound–β-strand architecture that defines the cleavage register independently of sequence, while steric exclusion by luminal domains restricts processing to specific protein termini.
+
+#### [Flexibility controls transport of weakly active filaments in crowded landscapes](<http://link.aps.org/doi/10.1103/fk5d-5bgy>)
+*Qingyi Di, Mohammad Fazelzadeh, and Sara Jabbari-Farouji* <br>
+Dynamic compliance enables self-propelled chains to reorient around physical barriers and escape localized trapping, optimizing their long-time diffusion through complex obstacle arrays.
+
+#### [Peptide Recognition by PCSK9 Proceeds through a Peripheral Gateway rather than the Cryptic P' Groove](<https://www.biorxiv.org/content/10.64898/2026.12.09.772523v1>)
+*Adhikari, S.; Dandekar, B. R.; Mondal, J.* <br>
+Generative pre-trained transformer-augmented molecular dynamics reveals that the modest binding affinity of the peptide inhibitor Pep2-8 arises from competition among four distinct surface sites encountered along a peripheral Loop I entry pathway, demonstrating that binder optimization should focus on silencing non-productive surface interactions rather than refining the target interface.
+
+#### [Phase time crystals and pairing in binary active chiral systems](<http://link.aps.org/doi/10.1103/lqpz-81dq>)
+*C. Reichhardt and C. J. O. Reichhardt* <br>
+A 180-degree out-of-phase circular drive applied to mutually repulsive particle species induces spontaneous bound-pair formation and robust spatiotemporal order.
+
+#### [Bindability of intrinsically disordered regions probed by de novo binder design](<https://www.biorxiv.org/content/10.64898/2026.12.07.772011v1>)
+*Sztangierska, W.; Grene, I. K.; Lampinen, V.; You, S. W.; Hilbig, J. R.; Kjaergaard, M.; Rogers, J. M.* <br>
+Systematically scanning disordered protein regions reveals that target peptides amenable to de novo binder design feature a balance of charged and hydrophobic residues, a low fraction of secondary structure breakers, and a strong propensity to form amphipathic secondary structures.
+
+#### [Crosstalk Accelerated Self-Limiting Assembly](<http://arxiv.org/abs/2612.15825v1>)
+*Andrew Bo Xiong Lasher, Gregory Snyder, Chrisy Xiyu Du* <br>
+Introducing a moderate degree of nonspecific particle interactions increases initial bond-formation rates, significantly speeding up soft-material formation without compromising target structure yield.
+
+#### [Dynamic Transcriptional Hubs Relay Distal Enhancer Activity to Gene Bursting in Live Cells](<https://www.biorxiv.org/content/10.64898/2026.12.09.772735v1>)
+*Jana, A.; Xiong, L.; Hafey, B.; Dutt, H.; Yao, L.; Shah, S.; Tasan, I.; Grimm, J. B.; Yu, H.; Hu, M.; Liu, Z. J.; Lavis, L. D.; Xie, L.* <br>
+BRD4-containing transcriptional hubs bridge the spatiotemporal mismatch between brief, second-scale enhancer-promoter contacts and minute-scale transcriptional bursting by assembling across the intervening genomic space prior to burst initiation and remaining promoter-associated during active transcription.
+
+#### [Refining the relaxometric constant in susceptibility source separation](<https://www.biorxiv.org/content/10.64898/2026.12.11.773457v1>)
+*Kim, T.; Kuegler, N.; Filo, S.; Burzynska, A. Z.; Pine, K. J.; Bazin, P.-L.; Zubkov, M.; Gasparello, A.; Talwar, P.; Vandewalle, G.; Grabner, G.; Endmayr, V.; Hametner, S.; Weiskopf, N.; Lee, J.; Kirilina, E.* <br>
+A novel multivariate regression model incorporating myelin-sensitive MRI parameters refines paramagnetic relaxometric constants, enabling accurate, biologically plausible subcortical myelin mapping that aligns with histological stains.
+
+#### [Higher-Order Graph Representation and Graph-Colouring-Based Sparse Stiffness Reconstruction for a Dragonfly-Inspired Architected Wing Lattice](<https://www.biorxiv.org/content/10.64898/2026.12.07.772061v1>)
+*Mishra, A.* <br>
+Distance-2 colouring of a hypergraph-derived interaction graph enables exact sparse stiffness matrix reconstruction directly from bonded-particle force evaluations, bypassing the need for analytical Hessians while achieving over a 200-fold reduction in computational evaluations.
+
+#### [AI-enhanced sampling efficiency in sample-based quantum diagonalization for Hamiltonian simulations demonstrated on a large-scale molecule dataset](<http://arxiv.org/abs/2612.18880v1>)
+*Jannis Born, Patrick Ruch, Joris Schaller, Moshiko Raboh, Federico Zipoli, Julian Schuhmacher, Dimitrios Christofidellis, Mara Graziani, Alberto Baiardi, Stefano Barison, Marvin Alberts, Alex Golts, Yoel Shoshan, Vadim Ratner, Antonio Foncubierta-Rodriguez, Doriela Grabocka, Anna van Elst, Francesco Tacchino, Frank Hongliang Chi, Efrat Hexter, May Hamri, Bibek Pokharel, Petar Jurcevic, Danil Kaliakin, Akhil Shajan, Fangchun Liang, Kenneth Merz, Ivano Tavernelli, Teodoro Laino, Matteo Manica* <br>
+AI-based configuration recovery models reconstruct electronic states from noisy quantum hardware outputs, doubling sampling efficiency and delivering higher ground-state energy accuracy across molecular systems up to 120 qubits.
+
+#### [A potassium ion mediates drug binding in the central cavity of calcium-activated potassium channels](<https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364372>)
+*Denis B. Tikhonov, Boris S. Zhorov* <br>
+Monte Carlo docking reveals that diverse inhibitors adopt a shared binding orientation—positioning aromatic groups near the selectivity filter and polar groups toward the cavity K⁺ ion—which explains structure-activity relationships, protonation effects, and drug-induced ion stabilization.
+
+#### [Multiple routes to red-shifted chlorophyll d-based photosynthesis](<https://www.nature.com/articles/s41467-026-80215-2>)
+*Mehra, Himanshu S., Magdaong, Nikki Cecil M., Flesher, David A., Shen, Gaozhong, Ulrich, Nikea J., Brininger, Christian M., Niedzwiedzki, Dariusz M., Miller, Scott R., Gisriel, Christopher J.* <br>
+Photosystem I in *Acaryochloris marina* achieves far-red light harvesting through diverse pigment environments and modular component evolution that converge on similar low-energy chlorophyll states near the energetic limit of oxygenic photosynthesis.
+
+#### [Transient Flows Reverse How Polymer Extensibility Controls Drop Breakup](<http://arxiv.org/abs/2612.12800v1>)
+*Yuan Yu, Yaolong Yu, Yanhui Ding, Shi Shu* <br>
+Early strain-locking of less extensible polymer chains while the neck is thick more than doubles the critical Weber number in fast three-dimensional eddies and produces an arrested beads-on-a-string regime.
+
+#### [The mitochondria paradox: where Boltzmann and Clausius temperatures separate](<http://arxiv.org/abs/2612.13454v1>)
+*Faezeh Khodabandehlou, Christian Maes* <br>
+Non-thermal agitation from respiratory machinery elevates the dynamic activity and population statistics of probe thermometers in mitochondria, causing them to report high temperatures even though the surrounding matrix water remains at the cell's ambient temperature.
+
+#### [Molecular mechanism of partially open Kv7.2 gate stabilization by gain-of-function variants](<https://www.cell.com/biophysj/fulltext/S0006-3495(26)03703-3?rss=yes>)
+*Agnese Roscioni, Giulio Alberini, Francesco Miceli, Fabio Benfenati, Maurizio Taglialatela, Luca Maragliano* <br>
+Activation gate variants G313S, A317T, and L318V elevate channel open probability and macroscopic current density by destabilizing the closed gate conformation and increasing central cavity hydration.
+
+#### [Stochastic co-assembly of two major pilins expands the structural diversity of archaeal type IV pili](<https://www.nature.com/articles/s41467-026-80225-0>)
+*Sonani, Ravi R., Sevillia, Victoria, Mochizuki, Tomohiro, Krupovic, Mart, Cvirkaite-Krupovic, Virginija, Egelman, Edward H.* <br>
+Cryo-EM analysis of the *Sulfurisphaera ohwakuensis* filament reveals a conserved helical core coupled with an irregular, heavily O-glycosylated surface architecture that shields the structure in extreme thermoacidophilic environments.
+
+#### [Recombinant Pyranose Oxidase and APEX2 as an Alternative Oxygen Scavenging System for Single-Molecule Localization Microscopy](<https://www.cell.com/biophysj/fulltext/S0006-3495(26)03706-9?rss=yes>)
+*Olyvia Weaver, Austin R. Clark, Rayna Addabbo, Schuyler B. van Engelenburg* <br>
+Utilizing recombinant pyranose oxidase and APEX2 prevents oxygen-induced photobleaching and promotes the reversible fluorophore dark-state transitions necessary to achieve sub-20 nm superresolution imaging.
+
+#### [Electrostatic Adsorption and Excluded Volume in Osmolyte-Modulated Disjoining Pressure of Nanoconfined Electrolytes](<http://arxiv.org/abs/2612.14724v1>)
+*Alexey Semenchuk, Victoria Vasileva, Nikolai Kalikin, Petr E. Brandyshev, Yury A. Budkov, Ilia Kopanichuk* <br>
+Zwitterionic osmolytes elevate the disjoining pressure of nanoconfined electrolytes through near-wall electrostatic adsorption and enhanced osmolyte-counterion hard-sphere interactions, an effect governed by the derivative of surface excess with respect to pore width rather than overall pore depletion.
+
+#### [Synergistic action of tandem RRM domains directs tethered repetitive binding of hnRNPA1 on telomeric ssDNA for the RPA-to-POT1 switch](<https://www.pnas.org/doi/abs/10.1073/pnas.2612587123?af=R>)
+*Lishuang Chen, Xiaoxuan Song, Xintian Ma, Xiang Li, Zhiyun Ren, Yanling Bao, Meng Hu, Bingkai Cheng, Hao Yang, Yi Zhao, Shaojuan Wu, Yuting Zhang, Dan Li, Jian Wu, Cong Liu, Bo Sun* <br>
+Distinct functional roles of an anchoring RRM1 domain and a dynamically swinging RRM2 domain enable the selective eviction of highly mobile RPA while permitting coexistence with less dynamic POT1.
+
+#### [Nanoscale organization of FcεRI aggregates is dictated by antigen structural properties and impacts mast cell degranulation](<https://www.cell.com/biophysj/fulltext/S0006-3495(26)03708-2?rss=yes>)
+*Derek A. Rinaldi, William K. Kanagy, Rachel M. Grattan, Jon Christian David, Hannah C. Kaye, Eric A. Burns, Marelessis Palomino, Shayna R. Lucero, Michael J. Wester, Lydia Tapia, Bruna Jacobson, Keith A. Lidke, Bridget S. Wilson, Diane S. Lidke* <br>
+Antigen structural variations in size and valency, evaluated using high-valency DNP-BSA and defined trivalent DF3, dictate the nanoscale organization of FcεRI aggregates to regulate mast cell signaling and degranulation.
+
+#### [Lipid Bilayer Tilt Moduli from X-ray Diffuse Scattering Experiments](<https://www.cell.com/biophysj/fulltext/S0006-3495(26)03731-8?rss=yes>)
+*Muhammed F. Erguder, Markus Deserno, John F. Nagle* <br>
+Small-scale lipid membrane deformations require incorporating tilt and splay-tilt elastic moduli into classical curvature elasticity to account for the energetic cost of intra-membrane rearrangements.
+
+#### [Carotenoid ring rotation enables nonlinear feedback in cyanobacterial photoprotection](<https://www.biorxiv.org/content/10.64898/2026.12.10.770769v1>)
+*Zabelskii, D.; Lee, S. E.; Lo Gerfo Morganti, G.; Klintrot, R.; Kumar, R.; Nag, P.; Creon, A.; Bielfeldt, S.; Rose, S. L.; Royant, A.; Bjelcic, M.; Chenchiliyan, M.; Casadei, C. M.; Kapetanaki, S. M.; Kepa, M.; Schapiro, I.; Lane, T. J.; Chukhutsina, V. U.* <br>
+The OCPY intermediate state features a pigment-dependent thermal barrier that enables orange carotenoid proteins to integrate light intensity, temperature, and pigment identity to set photoprotective thresholds in cyanobacteria.
+
+#### [Analyzing post-transcriptional regulation in stochastic gene expression models using partitioned Poisson arrivals](<http://link.aps.org/doi/10.1103/23xb-w2kt>)
+*Kenny Wong, Argenis Arriojas, Sho Inaba, Hodjat Pendar, Abhyudai Singh, and Rahul Kulkarni* <br>
+Cellular mechanisms modulate natural gene expression noise to drive protein level fluctuations and phenotypic heterogeneity within populations of genetically identical cells.
+
+#### [Cohesin can tether two DNA molecules without ring entrapment](<https://www.nature.com/articles/s41467-026-79561-y>)
+*Fisher, Gemma L. M., Voulgaris, Menelaos, Cross, Stephen J., Koetje, Anno I., Francis, Alice J., Aragon, Luis* <br>
+Monomeric cohesin initially loaded onto one DNA molecule via Scc2-4 and ATP captures a second DNA strand to form a stable, salt-resistant bridge even when its Smc hinge is absent or its kleisin subunit is cleaved.
+
+#### [Ergodicity of the SAMC Sampler for Fully Packed Chain-Ring Polymer Melts](<http://arxiv.org/abs/2612.17966v1>)
+*Jason Cantarella, Seth Nelson* <br>
+Natural ergodicity conditions for the Self-Assembly Monte Carlo sampler on rectangular cubic lattices reveal a universal master curve relating knot probability to knot complexity for confined random Hamiltonian cycle knots, independent of lattice type and domain shape.
+
+#### [Novel method to detect human autoantibodies: lipid-based biosensing for AAVEs](<https://www.biorxiv.org/content/10.64898/2026.12.10.772904v1>)
+*Barletti, B.; Paracini, N.; Fragneto, G.; Vilgrain, I.; Crnello, B.; Maccarini, M.; Martin, D.* <br>
+Gramicidin A ion channels embedded in a tethered bilayer lipid membrane enable direct, label-free electrical detection of autoantibodies by using electrochemical impedance spectroscopy to measure conductance drops caused by antibody-induced channel crosslinking.
+
+#### [Quantifying the Emergence of Population-Level Activity in Neuronal Systems](<http://link.aps.org/doi/10.1103/r2tq-9vms>)
+*Hardik Rajpal, Pedro A. M. Mediano, Madalina I. Sas, Henrik J. Jensen, and Fernando E. Rosas* <br>
+Interactions between neuronal assemblies drive collective dynamics through oscillations that exert downward causation and avalanches that approach causal decoupling.
+
+#### [Lean before you leap: posture, stance width, and steering limits in a whole-body Drosophila model](<https://www.biorxiv.org/content/10.64898/2026.12.07.772038v1>)
+*Zabala, F. A.* <br>
+Bilaterally identical leg joint torques produce biologically realistic lateral escape speeds and directional steering in a dynamic fruit fly model, with performance critically bounded by stance width, wing posture, ground friction, and sub-millisecond leg timing differences.
+
+#### [The subdiffusive behavior of double-strand breaks in chromatin in changing environment](<http://arxiv.org/abs/2612.12050v1>)
+*Vladimir V. Papoyan, Yevgeni Sh. Mamasakhlisov, Sergei Fedotov* <br>
+Mutual structural adaptation and environmental ordering drive the repair dynamics of chromatin double-strand breaks, a mechanism captured using a rotor-router walk model.
+
+#### [Optical tweezers and Raman microspectroscopy probe cancer-associated fibroblast and immune-cell mechanics in in vitro pancreatic tumor microenvironment models](<https://opg.optica.org/abstract.cfm?URI=boe-18-1-240>)
+*Zhuo Fang, Yuting Sun, Chen Wang, Li Yao, Jianguo Feng, Liming Zhu, Huaizhou Jin, Shangzhong Jin* <br>
+Cancer-associated fibroblasts and immune cells dynamically alter their biomechanical and biochemical properties to construct a dense stromal barrier that restricts drug delivery in pancreatic ductal adenocarcinoma.
+
